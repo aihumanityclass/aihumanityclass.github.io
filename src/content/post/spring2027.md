@@ -8,7 +8,7 @@ author = "David Evans"
 
 **AI &amp; Humanity** will be offered again in Spring 2027!
 
-This website should give a pretty good idea what the class will be like. Some things will change, though, and information about the Spring 2027 class will be posted here closer to the beginning of the Spring semester.
+You can see the <a href="/s26/">Spring 2026 Course Website</a> to get a pretty good idea what the class will be like. Some things will change, though, and information about the Spring 2027 class will be posted here closer to the beginning of the Spring semester.
 
 The class is scheduled for **Tuesdays** and **Thursdays**, **2:00-3:15pm** in **Thornton Hall E316**.
 

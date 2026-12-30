@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{ $archivePosts := where site.RegularPages "Section" "s26" }}
+{{ $archivePosts = where $archivePosts "RelPermalink" "!=" "/s26/posts/" }}
+{{ $archivePosts = where $archivePosts "Title" "!=" "Quotes" }}
+
+<div class="content">
+  <article class="article">
+    <h1 class="pagetitle">{{ .Title }}</h1>
+    <div class="post-body">
+      {{ .Content }}
+      <ul style="list-style: none; margin-left: 0;">
+      {{ range $archivePosts.ByDate }}
+        <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>: <a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{ end }}
+      </ul>
+    </div>
+  </article>
+</div>
+{{ end }}

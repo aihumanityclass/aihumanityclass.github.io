@@ -17,6 +17,8 @@ unsafe= true
 
 [permalinks]
     post = "/:slug/"
+    s26 = "/s26/:slug/"
+    blogs = "/s26/blogs/:slug/"
     code = "/:slug/"
 
 [taxonomies]

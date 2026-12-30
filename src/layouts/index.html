@@ -1,8 +1,5 @@
 {{ define "main" }}
-{{ $posts_title := index .Site.Params "posts_title" | default "Posts" }}
 {{ $posts_count := index .Site.Params "posts_count" | default 20 }}
-{{ $pubs_title := index .Site.Params "pubs_title" | default "Publications" }}
-{{ $pubs_count := index .Site.Params "pubs_count" | default 20 }}
 
    <div class="container">       
    <div class="sidebar">
@@ -13,42 +10,11 @@
 </p>   
 <p>
 University of Virginia<Br>
-cs4501 Spring 2026<br>
+cs4501 Spring 2027<br>
 <em>AI and Humanity</em>
 </p>
    <p>
-      <b><a href="/syllabus/">Syllabus</a></b><br>
-      <b><a href="/schedule/">Schedule</a></b><br>
-      <b><a href="/blogs/">Class Blogs</a></b>
-      <div style="padding-left: 12px;margin-top: -12px;line-height: 1.2;">
-      <font size="-1">
-      <a href="/class1">1: Intro</a> (No Blog)<br>
-      <a href="/class2">2: Golden Ages</a> (No Blog)<br>
-      <a href="/blogs/class3">3: Loving Grace</a><br>
-      <a href="/blogs/class4">4: AI 2027/Normal Tech</a><br>
-      <a href="/blogs/class5">5: Genomics</a><br>
-      <a href="/blogs/class6">6: Clinical Medicine</a><br>
-      <a href="/blogs/class7">7: Bias</a><br>
-      <a href="/blogs/class8">8: Interpretability</a><br>
-      <a href="/blogs/class9">9: Extractability</a><br>
-      <a href="/blogs/class10">10: Software</a><br>
-      <a href="/blogs/class11">11: Development</a><br>
-      <a href="/blogs/class12">12: Adolescence I</a><br>
-      <a href="/blogs/class13">13: Adolescence II</a><br>
-      <a href="/blogs/class14">14: War</a><br>
-      <a href="/blogs/class15">15: <em>Can we survive?</em></a><br>
-      <a href="/blogs/class16">16: Jobs for Humans</a><br>
-      <a href="/blogs/class17">17: Universal Basic</a><br>
-      <a href="/blogs/class18">18: Creativity</a><br>
-      <a href="/blogs/class19">19: Creativity II</a><br>
-      <a href="/blogs/class20">20: Project Pitches</a><br>
-      <a href="/blogs/class21">21: Model Collapse</a><br>
-      <a href="/blogs/class22">22: LLM Memorization</a><br>
-      <a href="/blogs/class23">23: "Midterm"</a><br>
-      <a href="/blogs/class24">24: Detecting AI</a><br>
-      <a href="/blogs/class25">25: Ask Anything</a><br>
-   </font>
-      </div>
+      <b><a href="/s26/">Spring 2026 Course</a></b>
       <br></br><br></br><br></br></p>
       <center>
    <a href="https://poe.com/s/x49oHdFp9FVX2qgndEnc"><img src="/images/alternate-logo.png" width=95%></a>
@@ -71,17 +37,12 @@ cs4501 Spring 2026<br>
 
 
     
-    {{ range first $posts_count (where site.RegularPages "Type" "in" site.Params.mainSections).ByDate.Reverse }}
+    {{ range first $posts_count (where site.RegularPages "Section" "post").ByDate.Reverse }}
     {{ partial "post-full-summary" . }}
     {{ end }}
 
    
 
-    <footer>
-      <nav>
-	<a href="/post/" class="button hollow primary">All {{ $posts_title }}</a>
-      </nav>
-    </footer>
 
 </div>
 </div>
