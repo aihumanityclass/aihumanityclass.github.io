@@ -1,0 +1,1348 @@
+<!doctype html>
+<html class="no-js" lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <title>Class Blogs | AI and Humanity</title>
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="/s26/assets/css/foundation.min.css">
+    <link rel="stylesheet" href="/s26/assets/css/highlight.min.css">
+    <link rel="stylesheet" href="/s26/assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="/s26/assets/css/academicons.min.css">
+    <link rel="stylesheet" href="/s26/assets/css/fonts.css">
+    <link rel="stylesheet" href="/s26/assets/css/finite.css">
+    <link rel="shortcut icon" href="/s26/images/humanitylogo.png">  
+    
+  </head>
+  <body>
+      
+    <header>
+      <nav class="nav-bar">
+	<div class="title-bar" data-responsive-toggle="site-menu" data-hide-for="medium">	      
+	  <button class="site-hamburger" type="button" data-toggle>
+	    <i class="fa fa-bars fa-lg" aria-hidden="true"></i>
+	  </button>
+	  <div class="title-bar-title site-title">
+	    <a href="https://aihumanityclass.github.io/">AI and Humanity</a>
+	  </div>
+	  <div class="title-bar-right pull-right">
+	    
+	    
+	  </div>
+	</div>
+	  
+	  <div class="top-bar" id="site-menu" >	      
+	    <div class="top-bar-title show-for-medium site-title">
+	      <a href="https://aihumanityclass.github.io/">AI and Humanity</a>
+	    </div>
+	    <div class="top-bar-left">
+	      <ul class="menu vertical medium-horizontal">
+		
+		
+	      </ul>
+	    </div>
+	    <div class="top-bar-right show-for-medium">
+	      
+	       <p class="groupstyle">Computer Science</br>University of Virginia</p>
+	      
+	    </div>
+	  </div>
+	</nav>
+      
+    </header>
+    
+    <main>
+      
+
+
+
+
+
+   <div class="container">       
+   <div class="sidebar">
+<p>
+          <center>
+<a href="https://poe.com/s/x49oHdFp9FVX2qgndEnc"><img src="/s26/images/humanitylogo.png" width=95%></a>
+</center>
+</p>   
+<p>
+University of Virginia<Br>
+cs4501 Spring 2026<br>
+<em>AI and Humanity</em>
+</p>
+   <p>
+      <b><a href="/s26/syllabus/">Syllabus</a></b><br>
+      <b><a href="/s26/schedule/">Schedule</a></b><br>
+      <b><a href="/s26/blogs/">Class Blogs</a></b>
+      <div style="padding-left: 12px;margin-top: -12px;line-height: 1.2;">
+      <font size="-1">
+      <a href="/s26/class1">1: Intro</a> (No Blog)<br>
+      <a href="/s26/class2">2: Golden Ages</a> (No Blog)<br>
+      <a href="/s26/blogs/class3">3: Loving Grace</a><br>
+      <a href="/s26/blogs/class4">4: AI 2027/Normal Tech</a><br>
+      <a href="/s26/blogs/class5">5: Genomics</a><br>
+      <a href="/s26/blogs/class6">6: Clinical Medicine</a><br>
+      <a href="/s26/blogs/class7">7: Bias</a><br>
+      <a href="/s26/blogs/class8">8: Interpretability</a><br>
+      <a href="/s26/blogs/class9">9: Extractability</a><br>
+      <a href="/s26/blogs/class10">10: Software</a><br>
+      <a href="/s26/blogs/class11">11: Development</a><br>
+      <a href="/s26/blogs/class12">12: Adolescence I</a><br>
+      <a href="/s26/blogs/class13">13: Adolescence II</a><br>
+      <a href="/s26/blogs/class14">14: War</a><br>
+      <a href="/s26/blogs/class15">15: <em>Can we survive?</em></a><br>
+      <a href="/s26/blogs/class16">16: Jobs for Humans</a><br>
+      <a href="/s26/blogs/class17">17: Universal Basic</a><br>
+      <a href="/s26/blogs/class18">18: Creativity</a><br>
+      <a href="/s26/blogs/class19">19: Creativity II</a><br>
+      <a href="/s26/blogs/class20">20: Project Pitches</a><br>
+      <a href="/s26/blogs/class21">21: Model Collapse</a><br>
+      <a href="/s26/blogs/class22">22: LLM Memorization</a><br>
+      <a href="/s26/blogs/class23">23: "Midterm"</a><br>
+      <a href="/s26/blogs/class24">24: Detecting AI</a><br>
+      <a href="/s26/blogs/class25">25: Ask Anything</a><br>
+   </font>
+      </div>
+      <br></br><br></br><br></br></p>
+      <center>
+   <a href="https://poe.com/s/x49oHdFp9FVX2qgndEnc"><img src="/s26/images/alternate-logo.png" width=95%></a>
+   </center>
+      <p></p><p>
+     Leader: <a href="https://www.cs.virginia.edu/evans">David Evans</a>
+   </p>
+
+
+   </div>
+
+
+    <div class="content">
+
+    <!--split-->
+<h1 id="blogging-mechanics">Blogging Mechanics</h1>
+<p>I believe each team has at least a few members with enough experience using git and web contruction tools that following these instructions won&rsquo;t be a big burden, but if not, it is also worthwhile to learn how to easily set up a free website using github pages.</p>
+<ul>
+<li>
+<p>Install <a href="https://gohugo.io/">Hugo</a>.  Hugo is a static website
+generator that builds a site from Markdown pages.  With homebrew on
+Mac OS X, this is easy: <code>brew install hugo</code>. (From what I&rsquo;ve heard, people are also able to use Hugo on linux and Windows without much difficulty, but I have not tried this myself.)</p>
+</li>
+<li>
+<p><a href="https://github.com/aihumanityclass/aihumanityclass.github.io/fork">Fork the github repository for the course website</a>.  This is what is used to build the
+<a href="https://aihumanityclass.github.io/">https://aihumanityclass.github.io/</a> site.  One of the members of the blogging team should do this, and then add write permissions for everyone to the forked repository so everyone on your team can contribute to it.</p>
+</li>
+<li>
+<p>Copy the <code>src/content/s26/blogs/template.md</code> file to create a new <code>src/content/s26/blogs/class[n].md</code> file.</p>
+</li>
+<li>
+<p>Update the header section (between the <code>+++</code> marks), including the title and author. Don&rsquo;t forget to <strong>update the date</strong> so your page will
+appear in the right order.</p>
+</li>
+<li>
+<p>Replace everything after the header with your content.</p>
+</li>
+<li>
+<p>If you have images or other content to incorporate in your page, store these in the <code>./src/static/images</code> or <code>./src/static/docs</code>. If you have more than a few images, you should create a new subdirectory for your content there. Using images and other resources to make your post interesting and visually compelling is
+highly encouraged!</p>
+</li>
+<li>
+<p>Write the blog page using Markdown.  Markdown is a simple markup
+language that can be used to easily generate both HTML and other
+output document formats.  You can probably figure out everything you
+need by looking at template, but for a summary of Markdown,
+see <a href="https://daringfireball.net/projects/markdown/syntax">Markdown: Syntax</a>.</p>
+</li>
+<li>
+<p>You can incorporate latex math into your markdown. Use <code>\\(</code> inline <code>\\)</code> for inline math, e.g., <code>\\( J_{min}\\}</code> and <code>$$ ... $$</code> for display math.</p>
+</li>
+<li>
+<p>Your post should include credits for any external materials you use,
+especially for any images you incorporate that you didn&rsquo;t produce.</p>
+</li>
+<li>
+<p>Please include full references to the papers, and links to the most
+definitive source available (usually this is to arxiv or a
+conference site, but could be the author&rsquo;s page). You should include
+additional links to relevant and useful reference or code
+repositories. Its good to have an overview section at the beginning
+of the post with links to all the main papers covered, and then to
+have links in specific sections to what is being covered.</p>
+</li>
+<li>
+<p>To test the post, run <code>make develop</code> (in the <code>src/</code> subdirectory of
+your repository).  This starts the Hugo development server, usually
+on port 1313 (unless that port is already in use).  Then, you can
+view the site with a browser at <code>localhost:1313</code>.</p>
+</li>
+<li>
+<p>When you are ready, submit a pull request to incorporate your
+changes into the main repository (and public course website).  I will probably notice the pull request, but please also send a message to me, so I know the post is ready to review.  At this stage, I will probably make some requests for improvements, and then will post the edited version to the course site.</p>
+</li>
+</ul>
+
+
+    
+    <h1><a href="/s26/projects/">Projects</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-05-26 00:00:00 &#43;0000 UTC" itemprop="datePublished">26 May 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <div class="row">
+<div class="column small-12 medium-6">
+<div style="background: #ffbf00; color: #1f2937; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Amber</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://srikarbangaru.github.io/moral-shift-research/"><img src="/s26/images/amber-project.png" width="90%" alt="Amber project image" /></a><br>
+<a href="https://srikarbangaru.github.io/moral-shift-research/"><em>When Models Change Their Minds</em></a>
+</div>
+</div>
+<div class="column small-12 medium-6">
+<div style="background: #ffe4c4; color: #3f2f22; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Bisque</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://taylorpetrofski.github.io/data-centers-in-orbit/">
+<img src="/s26/images/bisque-project.png" width="93%" alt="Bisque project image" /></a><br>
+<a href="https://taylorpetrofski.github.io/data-centers-in-orbit/"><em>Data Centers in Orbit</em></a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="column small-12 medium-6">
+<div style="background: #00ffff; color: #083344; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Cyan</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://github.com/Ru1zhc3/AI-Humanity-Project"><img src="/s26/images/cyan-project.png" width="100%" alt="Cyan project image" /></a><br>
+<a href="https://github.com/Ru1zhc3/AI-Humanity-Project"><em>Political Content Moderation Across Models and Languages</em></a>
+</div>
+</div>
+<div class="column small-12 medium-6">
+<div style="background: #b565d9; color: #fdf4ff; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Dahlia</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://saloneeverma.github.io/ai-art-investigation"><img src="/s26/images/dahlia-project.png" width="90%" alt="Dahlia project image" /></a><br>
+<a href="https://saloneeverma.github.io/ai-art-investigation"><em>Can AI Produce "Real" Art?</em></a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="column small-12 medium-6">
+<div style="background: #ff6b35; color: #fff7ed; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Ember</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://ai-resume-screening-sim.vercel.app/">
+<img src="/s26/images/ember-project.png" width="90%" alt="Ember project image" /></a>
+</br>
+<a href="https://ai-resume-screening-sim.vercel.app/"><em>AI in Hiring</em></a>
+</div>
+</div>
+<div class="column small-12 medium-6">
+<div style="background: #ff00ff; color: #1f0830; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Fuchsia</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://github.com/CS4501-Project-S2026">
+<img src="/s26/images/fuchsia-project.png" width="100%" alt="Fuchsia project image" /></a><br>
+<a href="https://github.com/CS4501-Project-S2026"><em>Security Vulnerabilities in 
+AI-Generated&nbsp;Websites
+</em></a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="column small-12 medium-6">
+<div style="background: #9a2a2a; color: #ffe9e9; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Garnet</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://ndiom10.github.io/teamgarnet.github.io/"><img src="/s26/images/garnet-project.png" width="95%" alt="Garnet project image" /><br>
+<a href="https://ndiom10.github.io/teamgarnet.github.io/index.html"><em>Students: Deskilled?</em></a>
+</div>
+</div>
+<div class="column small-12 medium-6">
+<div style="background: #8e9b55; color: #111827; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Hazel</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://cshazel2026.substack.com/">
+<img src="/s26/images/hazel-project.png" width="90%" alt="Hazel project image" /></a><br>
+<a href="https://cshazel2026.substack.com/"><em>May I AI?</em></a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="column small-12 medium-6">
+<div style="background: #4b0082; color: #f3e8ff; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Indigo</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://competing-futures.vercel.app/">
+<img src="/s26/images/indigo-project.png" width="90%" alt="Indigo project image" /></a><br>
+<a href="https://competing-futures.vercel.app/"><em>Competing Futures</em></a>
+</div>
+</div>
+<div class="column small-12 medium-6">
+<div style="background: #00a86b; color: #eafff6; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Jade</div>
+<div style="text-align: center; padding: 0.75rem 0;">
+<a href="https://github.com/dhu2022-dev/terminal-algo-strategy">
+<img src="/s26/images/jade-project.png" width="100%" alt="Jade project image" /></a><br>
+<a href="https://github.com/dhu2022-dev/terminal-algo-strategy"><em>Tuning Aggression in a Terminal Bot</em></a>
+</div>
+</div>
+</div>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/schedule-for-final-presentations/">Schedule for Final Presentations</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-26 00:00:00 &#43;0000 UTC" itemprop="datePublished">26 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <h2 id="monday-4-may-rice-514">Monday 4 May (Rice 514)</h2>
+<p><strong>Cyan</strong>, Monday 4 May 10:00am Rice 514<br>
+<strong>Hazel</strong>, Monday 4 May 2:00pm Rice 514<br>
+<strong>Jade</strong>, Monday 4 May 2:45pm Rice 514</p>
+<h2 id="tuesday-5-may-rice-414">Tuesday, 5 May (Rice 414)</h2>
+<p><strong>Amber</strong>, Tuesday 5 May 8:15am Rice 414<br>
+<strong>Dahlia</strong>, Tuesday 5 May 9:00am Rice 414<br>
+<strong>Indigo</strong>, Tuesday 5 May 9:45am Rice 414<br>
+<strong>Garnet</strong>, Tuesday 5 May 10:30am Rice 414</p>
+<h2 id="wednesday-6-may-rice-514">Wednesday, 6 May (Rice 514)</h2>
+<p><strong>Fuschia</strong>, Wednesday 6 May 1:30pm Rice 514</p>
+<h2 id="thursday-7-may-rice-514">Thursday, 7 May (Rice 514)</h2>
+<p><strong>Ember</strong>, Thursday 7 May 10:00am, Rice 514</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class25/">Class 25: Ask Anything</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-16 00:00:00 &#43;0000 UTC" itemprop="datePublished">16 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><strong>Blogging Team 6</strong>: Zach Bernas, Clare O’Dwyer, Michelle Hu, Suhanee Singh, Mina Tunley</p>
+<hr>
+<h2 id="-announcement-teams-should-sign-up-for-a-final-presentation-time-at-this-link">📢 <strong>Announcement: Teams should sign up for a final presentation time <a href="https://docs.google.com/spreadsheets/d/1HSYpXlVMYVt5mhAu4o34xSm-6jVyj4FaF_uvWGoYU1k/edit?usp=drivesdk">at this link</a>!</strong></h2>
+<hr>
+<p><strong>Slides:</strong> [<a href="https://www.dropbox.com/scl/fi/vir817kheay3crd0rn558/cs4501ha-s26-class24.pdf?rlkey=dzi7v0re0xowi1gizf1n36jlt&amp;dl=0">PDF</a>]</p>
+<h2 id="advice-for-presentations"><strong>Advice for Presentations</strong></h2>
+<p>Don&rsquo;t:</p>
+<ul>
+<li>Have too many bullet lists or text</li>
+<li>Read from a script</li>
+<li>Have generic slide titles like &ldquo;Background&rdquo; or &ldquo;Introduction&rdquo;</li>
+<li>Display unclear data or pictures</li>
+</ul>
+<p>Do:</p>
+<ul>
+<li>Have meaningful titles or no titles if not needed</li>
+<li>Choose to display data and graphs that make sense for the medium (presentation)</li>
+<li>Ask your team&rsquo;s amicrit/navamigo for feedback</li>
+</ul>
+<hr>
+<h2 id="pitfalls-in-data-display"><strong>Pitfalls in Data Display</strong></h2>
+<p><strong>A Review of Anthropic&rsquo;s Figures in <a href="https://www.anthropic.com/research/labor-market-impacts"><em>Labor market impacts of AI</em></a></strong></p>
+<h3 id="figure-1"><strong>Figure 1</strong></h3>
+<center style="margin: 30px">
+<img src="/s26/images/class_25_blog/figure1.png" width="60%" alt="Anthropic Figure 1">
+</center>
+<p>Problems:</p>
+<ul>
+<li>Graphs should get across a lot of information quickly— the user has to put in a lot of effort to only learn 3 numbers</li>
+<li>Horizontal and vertical axes are not explained or obvious</li>
+<li>Presents uncertain data in an overly precise way, without any explanation of what is actually plotted</li>
+<li>Too much text in the caption</li>
+<li>The text is too small</li>
+</ul>
+<h3 id="figure-2"><strong>Figure 2</strong></h3>
+<center style="margin: 30px">
+<img src="/s26/images/class_25_blog/figure2.png" width="60%" alt="Anthropic Figure 2">
+</center>
+<p>Problems:</p>
+<ul>
+<li>Wrong choice of plot (radar plots are useful when the goal is to quickly compare many plots)</li>
+<li>Requires decoding with a key</li>
+<li>Title and caption duplicate</li>
+<li>No thought put into the colors</li>
+<li>Categories are not ordered meaningfully</li>
+</ul>
+<p>(See the <a href="https://www.dropbox.com/scl/fi/vir817kheay3crd0rn558/cs4501ha-s26-class24.pdf?rlkey=dzi7v0re0xowi1gizf1n36jlt&amp;dl=0">slides for suggested improvements</a>].)</p>
+<h3 id="figure-3"><strong>Figure 3</strong></h3>
+<center style="margin: 30px">
+<img src="/s26/images/class_25_blog/figure3.png" width="60%" alt="Anthropic Figure 3">
+</center>
+<p>Problems:</p>
+<ul>
+<li>Ugly and boring</li>
+<li>Too much text</li>
+<li>The text is too small and difficult to read</li>
+<li>Title and caption duplicate</li>
+<li>Tables should not have lines separating columns or rows as their most visible feature</li>
+<li>It is called a &ldquo;Figure&rdquo; but is really a &ldquo;Table&rdquo;</li>
+</ul>
+<p>(See the <a href="https://www.dropbox.com/scl/fi/vir817kheay3crd0rn558/cs4501ha-s26-class24.pdf?rlkey=dzi7v0re0xowi1gizf1n36jlt&amp;dl=0">slides for a slight improvement</a>].)</p>
+<h3 id="figure-4"><strong>Figure 4</strong></h3>
+<center style="margin: 30px">
+<img src="/s26/images/class_25_blog/figure4.png" width="60%" alt="Anthropic Figure 4">
+</center>
+<p>Positives:</p>
+<ul>
+<li>Scatterplots convey a lot of information quickly</li>
+<li>Interesting points are labeled directly in the graph</li>
+</ul>
+<p>Problems:</p>
+<ul>
+<li>Text is too small</li>
+<li>0 on the y-axis represents the threshold of positive and negative change, but it is not emphasized</li>
+<li>The labels are clunky and labeled points having a different shape is confusing</li>
+<li>Color is not used to distinguish points</li>
+<li>If slope is important, label it. Trendline itself is questionable, and heavily influenced by a few datapoints</li>
+</ul>
+<h3 id="ai-and-data-visualization"><strong>AI and Data Visualization</strong></h3>
+<p>AI can be a useful tool for data visualization, but do not plug your data into AI blindly because it will probably not create an accurate representation of the data. You should use AI for reformatting data or getting code to create graphs. <a href="https://library.virginia.edu/data/statlab">UVA StatLab</a>, which provides free statistics consulting to students, also has the service of auditing and verifying AI output.</p>
+<h3 id="final-exhortations-on-data-presentation"><strong>Final Exhortations on Data Presentation</strong></h3>
+<ol>
+<li>No self-respecting computer scientist uses Excel (or something even worse like Google Sheets) to generate a data visualization.</li>
+<li>No one who cares about presenting data uses the default colors.</li>
+<li>Don’t make your audience put more effort into understanding your graphic than you put into making it.</li>
+</ol>
+<h3 id="why-does-anthropic-have-bad-graphics"><strong>Why Does Anthropic Have Bad Graphics?</strong></h3>
+<p>One student suggested a cynical take that Anthropic purposely uses unclear graphics to misrepresent data, prevent viewers from understanding their data, and encourage support of their narrative. Prof. Evans believes that this take gives Anthropic more credit than they are actually due, and that these bad graphics are a result of specialized people no longer being hired and researchers assuming that they can make good graphics themselves, probably with AI.</p>
+<p>[Note: On April 17 (the day after this class), Anthropic announced <a href="https://www.anthropic.com/news/claude-design-anthropic-labs"><strong>Claude Design</strong></a>. Presumably Anthropic does have some competent graphic designers who worked on this, although the examples in the demo video are not great in my (Dave) opinion.]</p>
+<hr>
+<h2 id="prof-evans-ask-me-anything"><strong>Prof. Evans&rsquo; Ask Me Anything</strong></h2>
+<p>This class is aiming for something in between Donald Knuth&rsquo;s <a href="https://youtu.be/CDokMxVtB3k?si=JeSFiSNZ0fyGIo9O&amp;t=2043">“All Questions Answered” event</a> at Stanford and Reddit AMAs (most popular one of all time is <a href="https://www.reddit.com/r/AMA/comments/1m9uhhe/my_mate_and_i_have_been_keeping_the_same/">the owner of a McDonald’s burger from 1995</a>).</p>
+<h3 id="whats-your-pdoom-probability-that-ai-will-end-humanity"><em>&ldquo;What’s your p(doom)? (probability that AI will end humanity)&rdquo;</em></h3>
+<p>Sam Altman’s p(doom) is 0.5. Prof. Evans’ is essentially 0. If doom means the end of humanity and good, this probability is negligible and distracts from investing effort in solving problems.</p>
+<h3 id="do-you-think-ai-has-had-more-positive-or-negative-influence-on-cs-majors-do-you-think-people-are-learning-more-or-less"><em>&ldquo;Do you think AI has had more positive or negative influence on CS majors? Do you think people are learning more or less?&rdquo;</em></h3>
+<p>Prof. Evans thinks we are the last generation at an advantage over others because we were exposed to AI later than others so had an opportunity to develop lots of skills and understanding with direct motivation that won&rsquo;t be available to the next generation, who will have a harder time to learn what we learned. This is similar to the difference between us and those who grew up learning assembly and compilers, but not as significant as us and the next generation. AI is the not the primary reason for the tough job market for entry CS roles.</p>
+<p>He hopes that we still have fun doing things manually or learning low level skills as a hobby, although there probably will not be a lot of jobs for those anymore. Things that were really painful or tedious are easier now. Learning is easier and more fun because of AI tools, and people who take advantage of that will learn a lot.</p>
+<h3 id="how-did-you-get-involved-in-ai-court-cases"><em>&ldquo;How did you get involved in AI court cases?&rdquo;</em></h3>
+<p>A former student who set up an ISP to sue spammers asked Prof. Evans to testify in a case against a spammer to prove that the packet headers were forged. U.S. and Plaintiff States v. Google LLC (2020) was Prof. Evan’s second court case. A PhD student did research on Google’s management of third-party cookies and data privacy with advertisers. Prof. Evans wrote a blog post on Google’s privacy decisions, which may have been how he got involved. He was involved in the remedy phase of the anti-trust case, which sought to require Google to share data on user search behaviors. Google argued they couldn’t do this without compromising privacy. He is currently on a LLM privacy case and only takes cases that are fun and that he supports.</p>
+<p>Further Reading:</p>
+<ul>
+<li>Serge Egelman, <a href="https://www.usenix.org/system/files/login/articles/1737-Egelman.pdf"><em>Suing Spammers for
+Fun and Profit</em></a>. USENIX login;, April 2004.</li>
+<li><a href="https://www.purduegloballawschool.edu/blog/news/google-landmark-case">More details on U.S. v. Google</a></li>
+<li><a href="https://www.justice.gov/atr/media/1397911/dl?inline">Prof. Evans&rsquo; Remedies Hearing Exhibit (2025) for U.S. v. Google</a></li>
+</ul>
+<h3 id="what-ai-related-prediction-from-5-years-ago-are-you-most-least-proud-of"><em>&ldquo;What AI-related prediction from &gt;5 years ago are you most/ least proud of?&rdquo;</em></h3>
+<p>Five years ago, Prof. Evans gave a talk on jobs for humans in the future at a fundraising event about AI affecting jobs. He was very optimistic about no one losing jobs and everyone having jobs that take advantage of their humanity, and he thinks this is still true.</p>
+<blockquote>
+<p>“I never make predictions and I never will” - Paul Gascoigne</p>
+</blockquote>
+<p><strong>Dave&rsquo;s note:</strong> I don&rsquo;t think I answered this question well at the time, so will add some more now. The most concrete recorded set of predictions I&rsquo;ve made is <a href="https://rust-class.org/class-23-invent-the-future.html">from this cs4414: Operating Systems class</a> (making predictions in 2014 for what will be in 2029). I&rsquo;m a bit embarrassed about my &ldquo;end to world poverty&rdquo; implied prediction, and the timing on Prediction #4 may be off by a few years (although that remains to be seen). For some more narrow predictions (focused on multi-party computation), the predictions I made in <a href="https://www.cs.virginia.edu/~evans/talks/ampc2014/">this 2014 talk</a> I think have turned out to look quite good.</p>
+<p>From a financial standpoint, the worst predictions I&rsquo;ve made have been telling people not to buy bitcoin since about 2009. Someone who ignored my advice and invested $1000 in bitcoin back then would have around a billion dollars today (on the other hand, they probably would have lost their private key, and then it would be worth $0). I was still discouraging students in my <a href="https://bitcoin-class.org/0/">Cryptocurrency Classes</a> (2015) from buying bitcoin, and if they had ignored me and invested $1000 then it would only be worth about half a million dollars today. Fortunately, I also tell students not to take financial advice from CS professors, so don&rsquo;t feel too bad about anyone who actually is not rich now because they didn&rsquo;t follow my advice.</p>
+<p>I guess the biggest implied AI-related predictions I made were deciding AI (and robotics in particular) was less interesting to work on than programming languages and then security back when I was an undergraduate student, around 1991. And then, being convinced that security issues related to AI were a good area to start working in around 2015. I didn&rsquo;t think of these as &ldquo;predictions&rdquo;, just following curiosity and opportunity to work on the things that seemed most interesting, but at some level, every decision we make about what to spend our time on is a prediction about the short-term and long-term future.</p>
+<h3 id="are-you-satisfied-with-how-the-class-has-gone"><em>&ldquo;Are you satisfied with how the class has gone?&rdquo;</em></h3>
+<p>Yes, and Prof. Evans is looking forward to project presentations. This is different from most CS classes. This class is dependent on student contributions, and most students have prepared interesting things/facilitated interesting discussion. Attendance and coming on time has been tough. Prof. Evans believes we are capable of deciding whether something is worth our time.</p>
+<h3 id="what-is-an-ethical-dilemma-or-hardest-choice-youve-faced-during-your-career"><em>&ldquo;What is an ethical dilemma or hardest choice you’ve faced during your career?&rdquo;</em></h3>
+<p>Prof. Evans has not necessarily had any ethical dilemmas in research. Sometimes the research of students is not worth publishing, leading to competing interests between professor and students. Most difficulty comes from figuring out how to help individual students succeed, which for PhD students sometimes means telling them they should be doing something else.</p>
+<h3 id="would-you-decorate-your-homeoffice-with-ai-generated-art"><em>&ldquo;Would you decorate your home/office with AI generated art?&rdquo;</em></h3>
+<p>Prof. Evan’s current office has art painted on the wall by his daughter. He currently has no AI-generated art on display, but has no prohibition on it. Most art he likes has personal meaning attached to it.</p>
+<p><strong>Dave&rsquo;s note:</strong> You should stop by to check out my daughter&rsquo;s wall painting!</p>
+<h3 id="what-do-you-think-is-the-biggest-problem-with-cs-students-currently-any-advice-to-be-a-better-student-and-scientist"><em>&ldquo;What do you think is the biggest problem with CS students currently? Any advice to be a better student and scientist?&rdquo;</em></h3>
+<p>Students know their own problems better than he does. However, CS recently became the default major for many people given its popularity. When Prof. Evans started teaching, CS was less popular and the few students were very passionate. With growth, more students started selecting CS as the &ldquo;default major&rdquo; and under external pressure to pick a major with good job opportunities. The trend is shifting again and more students are likely to be truly interested in CS.</p>
+<h3 id="what-is-your-favorite-use-of-ai"><em>&ldquo;What is your favorite use of AI?&rdquo;</em></h3>
+<p>Writing code using languages and APIs he personally does not understand, which removes some of the tedious work.</p>
+<h3 id="what-is-the-most-awesome-ai-generated-video-you-have-seen"><em>&ldquo;What is the most awesome AI-generated video you have seen?&rdquo;</em></h3>
+<p><em>πHard</em> (2026), &ldquo;starring&rdquo; Neil deGrasse Tyson, Elon Musk, Stephen Hawking, Mr. Beast, Bill Gates, and more.</p>
+<center style="margin: 30px">
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=CNbmoVdirxw" target="_blank">
+ <img src="http://img.youtube.com/vi/CNbmoVdirxw/mqdefault.jpg" alt="PI HARD | Official Trailer 2026 | AI OR DIE Productions" width="400" border="10" />
+</a>
+</center>
+<h3 id="what-is-the-most-offensive-ai-generated-video-you-have-seen"><em>&ldquo;What is the most offensive AI-generated video you have seen?&rdquo;</em></h3>
+<p>AI Actress Tilly Norwood&rsquo;s music video <em>Take The Lead</em> (2026).</p>
+<center style="margin: 30px">
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=G7V2Biy3omw" target="_blank">
+ <img src="http://img.youtube.com/vi/G7V2Biy3omw/mqdefault.jpg" alt="Tilly Norwood | Take The Lead (Official Music Video)" width="400" border="10" />
+</a>
+</center>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/class-25-ask-anything/">Class 25: Ask Anything</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-16 00:00:00 &#43;0000 UTC" itemprop="datePublished">16 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><a href="https://www.dropbox.com/scl/fi/vir817kheay3crd0rn558/cs4501ha-s26-class24.pdf?rlkey=dzi7v0re0xowi1gizf1n36jlt&amp;dl=0"><strong>Class 25 Slides</strong> (PDF)</a></p>
+<p>The Donald Knuth &ldquo;All Questions Answered&rdquo; video is here: <a href="https://youtu.be/CDokMxVtB3k?si=JeSFiSNZ0fyGIo9O&amp;t=2043">https://youtu.be/CDokMxVtB3k?si=JeSFiSNZ0fyGIo9O&amp;t=2043</a></p>
+<ul>
+<li><a href="https://people.cs.uchicago.edu/~ravenben/bits/knuth.pdf"><em>All Questions Answered</em></a>). Notices of the AMS, March 2002. (If you&rsquo;re using Overleaf, you are using a typesetting system built on top of TeX, which Donald Knuth created to typeset his books. One of the questions here is about that.)</li>
+</ul>
+<p>The Most Awesome video is: <a href="https://youtu.be/CNbmoVdirxw?si=iIozfUUPTa_LMKku">πHard</a>. (I will not dignify the &ldquo;Most Offensive&rdquo; video with a link here, but you can probably find it if you really want to.)</p>
+<p>Added: the blog is now posted: <a href="/s26/blogs/class25"><strong>Class 25: Ask Anything</strong></a>.</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class24/">Class 24: Detecting AI Generated Content</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-14 00:00:00 &#43;0000 UTC" itemprop="datePublished">14 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><strong>Blogging Team 4</strong>: Aaryan Asthana, Jason Chin, Sarah Petchel, Taylor Petrofski, Katherine Anne Rukavina</p>
+<h2 id="news-claude-mythos-and-project-glasswing">News: Claude Mythos and Project Glasswing</h2>
+<p><strong>Presented by Professor Evans</strong>: <a href="https://www.dropbox.com/scl/fi/n2z3ehobzixqetzf0xjyr/cs4501ha-s26-class23.pdf?rlkey=wje4i8ck4ifi7digunfwcoaei&amp;dl=0">Slides</a></p>
+<h3 id="articles-discussed">Articles Discussed</h3>
+<ol>
+<li>
+<p>Fort, Stanislav. (2026, April 7). <a href="https://aisle.com/blog/ai-cybersecurity-after-mythos-the-jagged-frontier"><em>AI Cybersecurity After Mythos: The Jagged Frontier</em></a>. Aisle Blog.</p>
+</li>
+<li>
+<p>Carlini, Nicholas, et al. (2026, April 7). Assessing Claude Mythos Preview’s cybersecurity capabilities. red.anthropic.com. <a href="https://red.anthropic.com/2026/mythos-preview/">https://red.anthropic.com/2026/mythos-preview/</a></p>
+</li>
+<li>
+<p>Niels Provos: <a href="https://www.linkedin.com/posts/nielsprovos_the-past-comes-back-to-haunt-you-til-that-share-7447374678643449856-fhEi"><em>The Past Comes Back To Haunt You</em></a>. LinkedIn Post, April 2026.</p>
+</li>
+</ol>
+<center>
+<div style="display: flex; justify-content: center; gap: 20px;">
+  <img src="/s26/images/claude_mythos.png" width="300">
+  <img src="/s26/images/project_glasswing.jpeg" width="300">
+</div>
+</center>
+<h2></h2>
+<p>Professor Evans opened class with news about Anthropic’s latest model and Project Glasswing. Anthropic announced a new model that will not be released to the public for approximately one month, though 40 partner companies have been granted early access to identify security vulnerabilities before the broader launch. The delay is because the model is considered too capable at cybersecurity tasks to release without careful vetting first.</p>
+<p>To illustrate whether that caution is justified, Prof. Evans walked the class through the vulnerability highlighted in Anthropic&rsquo;s blog post: a 27-year-old bug in OpenBSD, originally written by Niels Provos in 1998. Mythos discovered a vulnerability in the code and a way to exploit it.</p>
+<p>The bug involved code that fails to check the start of a range, with a second condition where the start is simultaneously at or below a hole’s start and strictly above the highest bit acknowledged.</p>
+<p>When asked whether they were surprised that such an old vulnerability had gone undetected, the class generally said no. Codebases of that age and scale contain enormous amounts of untested legacy code, and this one had been exploitable for 27 years without anyone catching it.</p>
+<p>The economics of the discovery also came up. While the total compute cost was reported at around $20,000, Prof. Evans noted that this number does not account for the human effort behind the testing harness and the manual effort needed to triage and assess the reported vulnerabilities and exploits. The specific run that found the bug actually cost less than fifty dollars, which the class agreed was not a representative picture of what the project actually required.</p>
+<p>The harness itself matters at least as much as the model, and cheaper models were also capable of finding the same error (as pointed out in the Aisle blog post).</p>
+<p>The class then discussed whether AI tools like this benefit attackers or defenders more. There was skepticism that guardrails on public models would be effective, since many people searching for security vulnerabilities are doing so for legitimate reasons. For large organizations like Google, the resources exist to deploy these tools defensively at scale.</p>
+<p>For older, unmaintained codebases, though, the advantage tilts toward attackers. All an attacker needs is one vulnerable entry point across billions of lines of code. AI also enhances the human side of attacks, assisting with social engineering and deception in ways that go beyond exploiting code. The class noted that defenders need to become just as technically sophisticated as attackers, though large companies do hold more resources overall.</p>
+<p>Prof. Evans closed on an optimistic note, reflecting Anthropic’s stated long-term view on the trajectory of these tools. He also showed the class a photo of a real glasswing butterfly. The class found this somewhat ironic, since the butterfly’s transparent wings evolved as camoflague to make it nearly invisible in its natural environment, giving the impression that Anthropic&rsquo;s name for Glasswing indicates a desire to hide things rather than reveal them.</p>
+<hr>
+<h2 id="lead-topic-detecting-ai-generated-content">Lead Topic: Detecting AI Generated Content</h2>
+<p><strong>Presented by Team 12:</strong> <a href="https://docs.google.com/presentation/d/1A_QQLj_ZGDUJVOwENPCR1o0dzG9XHxq03DiJ5y9bJSQ/edit?slide=id.p#slide=id.p">Slides</a></p>
+<p><strong>Reading:</strong></p>
+<ul>
+<li>
+<p>Hanlin Zhang, Benjamin L. Edelman, Danilo Francati, Daniele Venturi, Giuseppe Ateniese, Boaz Barak. <a href="https://arxiv.org/abs/2311.04378"><em>Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models</em></a>. ICML 2024. [<a href="https://arxiv.org/pdf/2311.04378">PDF</a>] [<a href="https://hanlin-zhang.com/impossibility-watermarks/">Website</a>, which includes a short <a href="https://www.youtube.com/watch?v=5DS2D8mLejg">Video Talk</a>]</p>
+</li>
+<li>
+<p>Pangram Labs. <em>How Pangram detects AI-generated content</em>. <a href="https://www.pangram.com/research/how-it-works">https://www.pangram.com/research/how-it-works</a></p>
+</li>
+</ul>
+<p><strong>Tools</strong></p>
+<ul>
+<li><a href="https://www.pangram.com/">Panagram AI Detector</a></li>
+<li><a href="https://gptzero.me/">GPTZero</a></li>
+</ul>
+<h2 id="overview">Overview</h2>
+<center><img src="/s26/images/watermarkex.png" width=50% alt=""></img><br>
+<p><em>Figure: example of watermarked image vs regular image <a href="https://electronics.howstuffworks.com/cameras-photography/tips/how-to-place-watermarks-on-pictures.htm">(source)</a></em></p>
+</center>
+<p>Team 12 opened with a poll: should AI-generated content carry a watermark?</p>
+<p>The team walked through three reasons:</p>
+<ul>
+<li>
+<p>The first was aiding training data integrity. There is growing concern about model collapse, the phenomenon where AI systems trained on AI-generated content begin to degrade over time. AI-authored conference papers are up 370% since 2023, which makes this more than a theoretical risk.</p>
+</li>
+<li>
+<p>The second reason was mitigating deception. Deepfakes and synthetic media erode public trust, and a voice deepfake has already been used to scam a CEO out of $243,000.</p>
+</li>
+<li>
+<p>The third was honesty in academic and professional contexts, where the question of who actually wrote something carries real consequences.</p>
+</li>
+</ul>
+<p>Team 12 then explained the technical landscape of detection. There are two main approaches. Fine-tuned encoder classifiers like BERT perform well but operate as black boxes and require labeled training data. Hybrid methods like XGBoost combined with writing style features are more interpretable but need carefully crafted features and tend to generalize poorly.</p>
+<p>Detection technology is improving, with Pangram claiming 99.85% overall accuracy on the models it was trained on and EditLens achieving 94% accuracy in distinguishing human from AI text more broadly. That said, these numbers come with the caveat that accuracy on training-distribution data may not hold as models continue to change.</p>
+<p>Team 12 also explained how watermarks work. The model is induced to embed a detectable signal in its output, making later identification easier. The vulnerability, though, is simple… just keep generating. Each successive iteration dilutes the watermark signal until it disappears when outputs are merged or reformatted into a single image or document.</p>
+<h2 id="activity">Activity</h2>
+<center><img src="/s26/images/AIwatermark.png" width=50% alt=""></img>
+<p>Example of watermarked AI-generated image vs regular image<br>
+Source : <a href="https://www.pcmag.com/news/google-creates-imperceptible-watermark-for-ai-generated-images">https://www.pcmag.com/news/google-creates-imperceptible-watermark-for-ai-generated-images</a></p>
+</center>
+<p>The class participated in a hands-on exercise. Given AI-generated examples, including a poem, a short essay, and a piece written in the style of a fifth-grader, students had five to seven minutes to modify the text until an AI detector classified it as human. The findings were interesting. Simply adding modifiers to make the writing less concise kept the AI score at 100%. One student managed to bring a piece to 0% by strategically changing key words. Changing analogies and punctuation proved particularly effective.</p>
+<p>Prof. Evans offered a pointed observation in response to the results. If a piece gets to 0% through human effort alone, it may not be a false negative anymore. If automation including the use of AI tools were used to get it there, then it is.</p>
+<h2 id="discussion">Discussion</h2>
+<p>The class addressed two broader questions. The first was whether policies should require AI companies to build watermarks into their model outputs, or whether it should be left to individual companies. The class was skeptical of mandates, given how easily watermarks can be removed. A distinction emerged between media types. For images and videos, watermarks seem more valuable because misinformation spreads faster than the public’s ability to question it. For text, the case is weaker. One question that stuck with the class was whether a watermark even matters if no one is in a position to care whether something is fake.</p>
+<p>The second question was whether the increased use of AI-generated content is detrimental to academia. A related concern came up during that conversation. If AI defaults to a particular vocabulary and writing style, human writers may be influenced by AI writing patterns—the em-dash was raised as useful punctuation mark that is disappearning from human language because it became viewed as a common AI tell. At some point, the line between AI and human writing may blur not just because detectors improve, but because human writing starts to look more like AI.</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class23/">Class 23: The Midterm</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-09 00:00:00 &#43;0000 UTC" itemprop="datePublished">9 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><strong>Blogging Team [8]</strong>: <em>Nifasha Diomede, Ariana Elahi, Alyssa Rodrigues, Yusaf Sharif, Maryam Younis</em></p>
+<h1 id="midterm-day">Midterm Day</h1>
+<h2 id="black-mirror-episode-white-christmas">Black Mirror episode &ldquo;White Christmas&rdquo;</h2>
+<p>In the beginning of the class, TA Bijan Boroumand thanked all the students for their hard work this semester and for their participation in discussions!</p>
+<center><img src="/s26/images/class23/White_ChristmasPic1.jpg" width=50% alt="Source: https://tvobsessive.com/2018/03/26/black-mirror-white-christmas/"></img>  
+</center>
+<p>For the remainder of the class period and for our midterm, we watched the Black Mirror episode “White Christmas” and were assigned to write a post-class reflection on it.</p>
+<p>The episode follows two men, Matt and Joe, as they discuss events from their pasts over Christmas dinner in a (presumably) remote cabin. The episode begins with Matt explaining a “hobby” he used to do at night, which involved being a dating coach for a group of men by being able to see what they see and stream it to other men in the group to live react and provide advice in romantic situations.</p>
+<p>Matt had to quit the hobby after one of his clients was involved in a murder-suicide with a woman while Matt and the rest of the men in the group were live-streaming it amongst themselves, so they were effectively all witnesses. Matt destroyed all his streaming equipment and attempted to go back to bed, but his wife caught him and “blocked” him, taking custody of his young daughter and kicking him out of the house.</p>
+<center><img src="/s26/images/class23/White_ChristmasPic2.jpg" width=50% alt="Source:https://www.youtube.com/watch?v=wm3RJE3f58s"></img>  
+</center>
+<p>Matt and Joe return to the kitchen, and as Matt tries to connect with him, he encourages Joe to share his story. Though reluctant at first, Joe eventually agrees.</p>
+<p>He begins by describing his relationship with his former partner, whom he loved deeply. One evening, after a dinner with friends, she seemed unusually distant. Later that night, while cleaning the kitchen, Joe discovers a positive pregnancy test and confronts her. He is overjoyed at the idea of becoming a father and feels ready to take this next step, but his girlfriend reveals that she does not want the baby and plans to have an abortion. This sparks a heated argument, during which she uses the implant “blocking” feature that renders Joe as a blurred figure and distorts his speech into incomprehensible noise. Frustrated and unable to communicate, Joe lashes out and throws a vase at the wall.</p>
+<p>The next morning, filled with regret, Joe intends to apologize, but she has already packed up and left him. He searches for her but cannot find any trace of her. Eventually, he spots a blurred woman with a visibly pregnant belly and realizes she kept the baby while still blocking him. Desperate, he tries to approach her, but his actions lead to legal trouble, and she files a restraining order, making it clear she wants nothing to do with him.</p>
+<p>Once again, we are brought back to the kitchen scene between Matt and Joe.</p>
+<center><img src="/s26/images/class23/White_ChristmasPic3.jpg" width=50% alt="Source:https://en.wikipedia.org/wiki/White_Christmas_%28Black_Mirror%29"></img>  
+</center>
+<p>Matt offers another story about the job he pursued after his divorce. We’re brought into a scene where a woman undergoes a mysterious surgery, though at first it’s unclear what it’s for. Later, we learn that a chip is implanted to study how her brain functions over the course of a week. After the chip is removed, the data is used to create a digital clone of her consciousness, which is placed into a “pod” that controls her smart home. This pod version can manage her daily routine. The pod can prep her toast and even wake her up gently by raising the blinds. However, the system begins to feel unsettling because this digital version of her appears to be sentient. At first, it doesn’t understand that it isn’t the original person even though Matt keeps reassuring the pod that it is simply made of code.</p>
+<p>Matt’s role is to orient this pod consciousness and explain its purpose. When the pod refuses to cooperate, Matt manipulates its perception of time: what feels like a minute to Matt translates into six months of isolation for the pod. Trapped alone with nothing to do, the digital consciousness eventually complies after enduring what is essentially prolonged solitary confinement.</p>
+<p>This raises a question: <em>If an AI could truly learn and replicate the workings of your brain, would that make it sentient?</em> If so, <em>would it also inherit human needs or even the capacity to suffer?</em></p>
+<hr>
+<p>Additional Sources:</p>
+<ul>
+<li>&ldquo;White Christmas (Black Mirror)&rdquo; (2026). Wikipedia. <a href="https://en.wikipedia.org/wiki/White_Christmas_(Black_Mirror)">Link</a></li>
+</ul>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/project-presentations/">Project Presentations</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-08 00:00:00 &#43;0000 UTC" itemprop="datePublished">8 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <h3 id="schedule">Schedule</h3>
+<p>You should already know your team&rsquo;s schedule for the project draft presentation from the feedback on your update a few weeks ago. Here is the full schedule:</p>
+<p><strong>Tuesday 21 April</strong></p>
+<p>Bisque<br>
+Dahlia<br>
+Hazel</p>
+<p><strong>Thursday 23 April</strong></p>
+<p>Amber<br>
+Cyan<br>
+Fuchsia<br>
+Jade</p>
+<p><strong>Tuesday 28 April</strong></p>
+<p>Ember<br>
+Garnet<br>
+Indigo</p>
+<h3 id="expectations">Expectations</h3>
+<p>Your presentation should be <strong>10 to 12 minutes</strong> long, with a hard cut-off at 13 minutes.</p>
+<p>You should aim to make an interesting, clear, and engaging presentation, following the presentation advice from <a href="/s26/blogs/class14/">Class 14</a> (or thoughtfully not following it but because you have a good reason to do something better, not because you have not thought about how to make your presentation effective).</p>
+<p>There will be time for questions after the presentation. Students on teams that are not presenting are expected to be polite and engaged listeners and ask insightful questions. If there aren&rsquo;t enough student questions, I may</p>
+<p>The day of your presentation (shortly after class), you should upload your presentation materials to the <a href="https://canvas.its.virginia.edu/courses/161890/assignments/879051">Canvas assignment</a>.</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/plans-for-upcoming-classes/">Plans for Upcoming Classes</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-08 00:00:00 &#43;0000 UTC" itemprop="datePublished">8 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <h3 id="readings-for-tuesday-14-april">Readings for Tuesday, 14 April</h3>
+<p>The topic for Tuesday 14 April will be detecting AI-generated content. The required reading is:</p>
+<ul>
+<li>Hanlin Zhang, Benjamin L. Edelman, Danilo Francati, Daniele Venturi, Giuseppe Ateniese, Boaz Barak. <a href="https://arxiv.org/abs/2311.04378"><em>Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models</em></a>. ICML 2024. [<a href="https://arxiv.org/pdf/2311.04378">PDF</a>] [<a href="https://hanlin-zhang.com/impossibility-watermarks/">Website</a>, which includes a short <a href="https://www.youtube.com/watch?v=5DS2D8mLejg">Video Talk</a>]</li>
+</ul>
+<p>In addition to reading the paper, you should try the <a href="https://www.pangram.com/">Pangram AI Detector</a> and read the blog post on <a href="https://www.pangram.com/research/how-it-works"><em>How Pangram detects AI-generated content</em></a>. Your goal is to either generate or find human-written text that it misclassifies as AI generated (a <em>false positive</em>), or generate AI-generated text that it misclassifies as written by a human (a <em>false negative</em>). You can also try <a href="https://gptzero.me/">GPTZero</a> (but it is too easy to find misclassifications for GPTZero for this to be a challenge).</p>
+<p>Optional additional reading:</p>
+<ul>
+<li>
+<p>Katherine Thai, Bradley Emi, Elyas Masrour, Mohit Iyyer. <a href="https://arxiv.org/abs/2510.03154"><em>EditLens: Quantifying the Extent of AI Editing in Text</em></a>. ICLR 2026. [<a href="https://arxiv.org/pdf/2510.03154">PDF</a>]</p>
+</li>
+<li>
+<p>Bradley Emi. <a href="https://www.pangram.com/blog/academic-papers"><em>AI Conference Papers are Increasingly Being Written by AI: up 370% since 2023</em></a>. 30 September 2024.</p>
+</li>
+<li>
+<p>Bradley Emi. <a href="https://www.pangram.com/blog/pangram-predicts-21-of-iclr-reviews-are-ai-generated"><em>Pangram Predicts 21% of ICLR Reviews are AI-Generated</em></a>]. 18 November 2025.</p>
+</li>
+</ul>
+<h3 id="plan-for-thursday-16-april">Plan for Thursday, 16 April</h3>
+<p>I will lead the class on Thursday, 16 April. There will not be any required readings or preparation for the class.</p>
+<p>I have a few possible ideas in mind for this, and appreciate any suggestions or requests. I may have an in-class poll on Tuesday to decide what to do in the Thursday class.</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class22/">Class 22: AI in Warfare and Copyrighted Books</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-07 00:00:00 &#43;0000 UTC" itemprop="datePublished">7 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p>Blogging Team 7: David Hu, Aryan Thodupunuri, Stella Hession, Pallavi Mamillapalli, and Carolyn Chen</p>
+<p><a href="#lead-recall-of-copyrighted-material-in-llms">Lead topic: Recall of copyrighted material in LLMs</a></p>
+<h1 id="news-the-first-ai-war">News: “The First AI War?”</h1>
+<p>Presented by Team 4: [<a href="https://docs.google.com/presentation/d/1mNzb8SomqXL59LR7dAS2c7rQnskUYEJSPTmG4ER-_bk/edit?usp=sharing">Slides</a>]</p>
+<ul>
+<li>Cieslak, M. <a href="https://www.bbc.com/news/articles/cdrm52g4pl2o"><em>Palantir UK boss says it’s up to militaries to decide how AI targeting is used in war</em></a>. BBC News, April 2026.</li>
+<li>Kim, W. (2026, March 10). <a href="https://www.techbrew.com/stories/ai-warfare-iran-maven"><em>The Pentagon’s growing use of AI in warfare. Tech Brew</em></a>. Morning Brew, 10 March 2026.</li>
+<li>Brown, M. <a href="https://www.forbes.com/sites/mikebrown/2026/03/30/the-first-ai-war-how-the-iran-conflict-is-reshaping-warfare/"><em>The First AI War: How The Iran Conflict Is Reshaping Warfare</em></a>. Forbes, March 2026.</li>
+<li><a href="https://www.dw.com/en/how-ai-is-shaping-the-war-in-iran/video-76654997"><em>How AI is shaping the war in Iran</em></a>. DW.com, 3 April 2026.</li>
+<li>Now, D. <a href="https://www.democracynow.org/2026/3/31/project_maven_manson_bloomberg_ai_warfare"><em>The AI War on Iran: Project Maven, a Secretive Palantir-Run System, Helps Pentagon Pick Bomb Targets</em></a>. Democracy Now!, 31 March 2026.</li>
+<li><a href="https://www.iiss.org/online-analysis/charting-middle-east/2026/04/the-proliferation-of-ai-enabled-military-technology-in-the-middle-east/"><em>The proliferation of AI-enabled military technology in the Middle East</em></a>. IISS, 2026.</li>
+</ul>
+<p>The news team opened by talking about recent fighting as what some people are already calling the first &ldquo;AI war&rdquo;, with two big operations on the table: <em>Epic Fury</em> and <em>Roaring Lion</em>. They weren’t obsessed with sci-fi killer robots; the point was what AI is actually doing in military operations today.</p>
+<p>A lot of the conversation landed on Maven and similar “smart” battlefield tools, including Palantir’s Maven Smart System. Everyone kept returning to humans in the loop. On paper someone still approves strikes, but the decision window can be so tight that people said they actually want more room to think, not less. Accuracy came up too: in some settings the tech may still be worse than a sharp human analyst, and that hits different when mistakes are lethal.</p>
+<p>Team 4 walked through something like the Palantir / Maven setup, where many separate feeds (we threw around a number like nine old systems) get collapsed into one dashboard with maps and symbology. That tied into targeting and awareness in the Middle East, including Israel, Iran, and Iraq. Below is a screenshot of the Maven-style interface (Woody Island on the map, layers on the left, a live FMV panel on the right) that matched what we were looking at in the presentation.</p>
+<center>
+<img src="/s26/images/class21/palantir-maven-dashboard.png" width="70%" alt="Screenshot of Palantir Maven Smart System showing satellite map of Woody Island with tactical overlays and side panels"></img>
+<p><em>Palantir Maven Smart System (© Palantir Technologies).</em></p>
+</center>
+<p>We also talked about reports that Google and Amazon have agreements to notify Israel when certain kinds of data are released in response to a government request. That raised questions about how tech companies interact with allied governments and where “platform policy” stops and national security starts.</p>
+<p>Palantir often describes Maven as a support tool, which sparked a whole thread on blame. If something goes wrong, who is responsible: the vendor, command, or the operator on the console? Several people said modern war can distance you from the violence while still amplifying how far one choice reaches. We kept coming back to telling civilians from combatants and whether it’s acceptable for systems to narrow or suggest those categories. Someone also asked why sensitive-looking software gets demo’d so openly on the internet.</p>
+<hr>
+<h1 id="lead-recall-of-copyrighted-material-in-llms">Lead: Recall of copyrighted material in LLMs</h1>
+<p>Presented by Team 11</p>
+<h2 id="readings-and-materials">Readings and materials</h2>
+<ul>
+<li>X. Liu, N. Mireshghallah, J. C. Ginsburg, and T. Chakrabarty, <a href="https://arxiv.org/abs/2603.20957"><em>Alignment Whack-a-Mole: Finetuning Activates Verbatim Recall of Copyrighted Books in Large Language Models</em></a>. arXiv:2603.20957 [cs.CL], revised 28 March 2026. [<a href="https://arxiv.org/pdf/2603.20957">PDF</a>]</li>
+<li>(Optional) J. Wu, <a href="https://technode.com/2026/02/10/bytedance-suspends-seedance-2-0-feature-that-turns-facial-photos-into-personal-voices-over-potential-risks/"><em>ByteDance suspends Seedance 2.0 feature that turns facial photos into personal voices over potential risks</em></a>. TechNode, 10 February 2026.</li>
+</ul>
+<h2 id="training-distribution-and-fair-use">Training, distribution, and fair use</h2>
+<p>Team 11 started with a straightforward question: is it copyright infringement to train frontier models on copyrighted books and other media? People split. Some thought using work without permission is clearly out of bounds. Others wanted to separate “what goes into training” from “what comes out,” and argued that memorization, republication, and replacing paid copies can matter as much as the scrape itself.</p>
+<p>We didn’t stay only on copying sentences. Style matters too: models that mimic how a particular writer or artist sounds raise questions about payment and consent. One side said models make it easier to capture value you’d normally pay for. The pushback was that blocking all copyrighted training data might be impossible in practice, so fair use and related law end up doing heavy lifting.</p>
+<p>Professor Evans connected the thread to how the Constitution sets up IP at the federal level, and to state moves like <a href="https://canvas.its.virginia.edu/courses/161890/discussion_topics/729761">Tennessee’s rules restricting voice cloning for training</a>. Companies argue training can be “transformative” because the model learns patterns, not a PDF you can flip through. The paper discussed is relevant to the question of whether or not an LLMs weights themself contain a “copy” of a copyrighted work, in the sense that may matter for copyright law.</p>
+<p>There are also sometimes questions about how the training data was obtained. Anthropic has a project where it is buying physical books and scanning them  (sometimes talked about next to Project Panama). It paid a $1.5B settlement in a lawsuit to copyright holders of books in a &ldquo;pirated&rdquo; book dataset (after the judge ruled that using content in training was itself not a copyright infringement and covered by fair use).</p>
+<p>In class we used alignment to mean the post-training shaping that keeps models helpful and less likely to leak training text in normal chat. The open question is whether alignment actually limits memorization or mostly makes extraction harder until you finetune or jailbreak.</p>
+<h2 id="paper-takeaway-finetuning-as-alignment-whack-a-mole">Paper takeaway: finetuning as “alignment whack-a-mole”</h2>
+<p>The authors of the <em>Alignment Whack-a-Mole</em> paper finetuned industrial large language models on tasks like turning plot summaries into full prose (think writing-assistant behavior) and demonstrated that models that rarely dump verbatim books use can still spit out huge chunks of held-out copyrighted novels after finetuning.</p>
+<p>Finetuning on one author (they highlight Haruki Murakami) can still unlock text from many other authors, which points to memorization sitting in pretraining and getting “woken up” later. When finetuning data is synthetic, extraction basically collapses, which fits the story that book-like finetuning interacts with whatever book piracy was in the base model. They also find different providers memorizing the same books in similar places, which looks like an industry-wide weak spot, not one bad vendor. On the legal side, they argue this kind of finetuning pressures fair-use reasoning that assumes alignment and filters are enough to stop protectable expression from leaking.</p>
+<p>This diagram from the lead team’s materials is a plain explanation of transfer learning: giant pretrain, then a smaller finetune step where early layers are frozen and later layers update. It isn’t from the paper itself, but it helps explain why a small adaptation step can change what the model outputs so dramatically.</p>
+<center>
+<img src="/s26/images/class21/fine-tuning-transfer-learning.png" width="70%" alt="Diagram titled Fine-tuning is based on transfer learning showing baseline LLM training and frozen early layers during fine-tuning"></img>
+<p>Pretraining and finetuning.
+Source: <a href="https://joseparreogarcia.substack.com/p/llms-explained-part-4-llm-fine-tuning-how-it-works"><em>LLMs explained</em>, Jose Garcia</a></p>
+</center>
+<p>In our terms: can an “aligned” production model still be nudged into outputting copyrighted books in its training data, especially after finetuning?</p>
+<p>Baseline chatting often looks safe; author-styled or continuation finetuning can crank up word-for-word recovery on books that never appeared in the finetune set. The synthetic-data experiments suggest the model already “knew” the books from pretrain rather than overfitting to one shelf. Swapping public-domain vs. locked-down settings and varying authors helped us separate “this one weird author” from “it’s mostly about base weights.”</p>
+<p>If an ordinary finetuning recipe can unlock long verbatim passages, it suggests that the base model still contains a &ldquo;copy&rdquo; of the work even if it cannot be extracted without the finetuning process.</p>
+<h2 id="where-responsibility-should-sit">Where responsibility should sit</h2>
+<p>We ended by asking: if alignment only reduces the amount of copyrighted material output in response to direct prompts instead of deleting it, should fixes focus on model design or on cleaning up training data and licenses?</p>
+<p>People floated stricter data licensing, products that bias toward short quotes and citations, blunt tools that depend on controlling the interface to the model like Copilot-style exact-match blocking for code, and putting more burden on users (with the usual uncomfortable note that anyone can pirate a book today without an LLM). Some classmates cared less about perfect memorization than about bad citations and missing credit.</p>
+<p>We also circled back to a simple definition: alignment is people steering the model toward a goal. It never promised the model forgets its training.</p>
+<h2 id="seedance-and-the-face-to-voice-scare">Seedance and the face-to-voice scare</h2>
+<p>ByteDance’s Seedance 2.0 came up through TechNode and a bit of optional reading. The short version is a video-plus-audio model where a reporter-style test claimed you could upload a face photo and get audio that sounded like that person’s real voice without a normal voice enrollment. Jimeng (the app name in China) walked back some uses of hyper-real reference photos and added live verification for certain avatars. It’s a concrete example of a shortcut from a headshot to plausible voice, and consent norms are not there yet.</p>
+<p>This frame is from one of the viral Seedance clips: a big-budget action look, obviously synthetic celeb-adjacent faces. It’s the kind of thing people share when they talk about how far video models have come.</p>
+<center>
+<img src="/s26/images/class21/seedance-ai-video-frame.png" width="88%" alt="AI-generated video frame showing two action-movie style figures on a rooftop at sunset"></img>
+<p><em>Still from a viral Seedance-generated video.</em></p>
+</center>
+<p>The downside list was what you’d expect: scams, deepfakes, identity theft, fraud, impersonation, and a world where people stop trusting video or assume everything is fake. We also asked whether “publicly accessible” online material is ethically fair game for training faces, voices, or text.</p>
+<p>Most of the room said no on ethics even if the law is murky. Digital resurrection and consent gaps came up, plus skepticism about how “public” datasets actually get built (scraping, leaks, weird platform terms).</p>
+<hr>
+<h1 id="additional-sources">Additional sources</h1>
+<ul>
+<li>Platform language via <a href="https://weibo.com/1642634100/5264696711578128">Sina Tech (Weibo)</a>; tester writeup <a href="https://mp.weixin.qq.com/s/f1OPhnHm8of1Ba3Hx1KzUA">MediaStorm (WeChat)</a>, linked from TechNode.</li>
+</ul>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class21/">Class 21: Model Collapse</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-02 00:00:00 &#43;0000 UTC" itemprop="datePublished">2 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><strong>Blogging Team 2</strong>: Amelia Chen, Laxmi Ghanate, Ryan Russo, Shaurya Singh, Matthew Vu</p>
+<h1 id="news-rip-sora">News: RIP Sora</h1>
+<p><strong>Presented by Team 3</strong> [<a href="https://docs.google.com/presentation/d/1O4tNKYWTxg-4E_SfDt7UDvFHapcqFXqHquK6X83m6tM/edit?usp=sharing">Slides</a>]</p>
+<p>Sora is an AI-generated video content platform, and the news team discussed how it was recently shut down by OpenAI.</p>
+<p>Sora produces videos from prompts. It was first released on social media and then as a standalone app trying to build a social media platform. There are some inconsistencies in the videos Sora can generate, including incorrect generation of body parts or frames being cut off too fast.</p>
+<p>The CEO of the AI detection platform Copyleaks described Sora as a &ldquo;content moderation nightmare&rdquo;. It spread rampant misinformation and could be used to make violent or racist content.</p>
+<p>OpenAI stated that they will still be using the video generation model for training content. The larger view of this is that this demonstrates an example of a limit placed on AI development which may emerge as a trend.</p>
+<p><strong>Discussion:</strong> <em>Should AI tools like Sora be released to the public if content moderation is not fully solved? Why or why not?</em></p>
+<p>The class discussed being against technologies like Sora (but the <a href="https://www.youtube.com/shorts/TU67zsRolOo">doorbell videos</a> are really funny and do bring joy to the world!), mentioning other technologies such as Grok AI, which have pushed people away from video technologies.</p>
+<p>Some argued the Sora platform should be more heavily moderated, but if Sora videos are being uploaded on external platforms, then it is not Sora&rsquo;s responsibility to regulate it.</p>
+<h1 id="lead-model-collapse">Lead: Model Collapse</h1>
+<p><strong>Presented by Team 10</strong> [<a href="https://docs.google.com/presentation/d/1Ou4CEQvRpeMwahgFm3EIvc2iJwFASLsgLip1iqk0W70/edit?usp=sharing">Slides</a>]</p>
+<ul>
+<li>
+<p>Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson and Yarin Gal. <a href="/s26/docs/model-collapse-2024.pdf"><em>AI models collapse when trained on recursively generated data</em></a>. Nature, July 2024.</p>
+</li>
+<li>
+<p>Rylan Schaeffer,  Joshua Kazdan, Alvan Caleb Arulandu, and Sanmi Koyejo. <a href="https://arxiv.org/pdf/2503.03150"><em>Position: Model collapse does not mean what you think</em></a>, 2025.</p>
+</li>
+</ul>
+<p>The lead team used the telephone game as an analogy for model collapse. When a model collapses, the same information is repeated, and over time, it degrades and loses its original meaning. The concern with this is that AI-generated data is going to fall into future models&rsquo; training data. The overarching issue the lead team brought up was that the model will start overestimating events that happen most often, and this will lead to model collapse.</p>
+<center>
+<img src="/s26/images/image-3.webp" width=50% alt="visualization of a model collapsing"></img>
+</center>
+<p>The lead team presented the optional reading, <a href="https://arxiv.org/pdf/2503.03150"><em>Model Collapse Does Not Mean What You Think</em></a>. The paper challenges the common idea that AI systems will eventually enter a “death spiral” where models become completely useless after being trained on synthetic data.</p>
+<p>The authors argue that model collapse is often misunderstood. Rather than being a total failure, collapse may appear as a gradual loss of variance in model outputs where models become “empty.” This is due to synthetic data being generally less diverse than human-generated data.</p>
+<p>Another thing discussed was that researchers do not agree on a single definition of model collapse. The paper identifies eight different definitions, which makes it difficult to have productive scientific discussions because different studies may be referring to different types of degradation.</p>
+<p>The lead team explained that many catastrophic predictions assume unrealistic conditions where training data is completely replaced with synthetic data generated by earlier models. Most AI systems mix synthetic data with large amounts of real human data. However, a real concern exists in the form of diversity collapse, where rare information disappears first. This could disproportionately affect marginalized perspectives and lead to models that repeat common patterns rather than reflecting the diversity of human-generated data. An issue that was talked about was data replacement.</p>
+<p>There was an assumption that models would slowly diverge until collapse, when the expected reality was that small portions of a model would become synthetic. Replacement assumes old data will be deleted and replaced by synthetic data, and accumulation is when data is compiled. Diversity collapse was described as the erasure of tails, where you imagine medical models that never diagnose rarer conditions. Solutions to the issue of data replacement mentioned were curation and filtering, watermarking, and human archiving.</p>
+<p><strong>Discussion:</strong> <em>What are some different metrics you can think of to identify “model collapse”?</em></p>
+<p>The class discussed several possible ways to identify model collapse before it becomes severe.</p>
+<p>One way was to compare the distribution of human-generated data to AI-generated outputs. If models began repeating the same phrases, patterns, or styles more frequently, it may indicate that diversity is shrinking. Another metric mentioned was the disappearance of tail data, where rare examples or uncommon phrases gradually disappear from model outputs. Students also referenced the concept of hallucinated data, where models begin generating outputs that were not present in the original dataset. Changes in population risk were also discussed, meaning the model’s performance on real human data becomes worse over time as it is increasingly trained on synthetic data.</p>
+<p><em>Which of the definitions of model collapse do you think is the most important?</em></p>
+<p>Different students emphasized different definitions of model collapse. One student argued that changes in scaling laws are the most important because they would require more computing, data, and cost for models to achieve the same performance.</p>
+<p>Another student suggested that the most important definitions are the ones related to diversity collapse, such as shrinking tails, hallucinated data, and entanglement of modes. These definitions captured the idea that AI systems may become increasingly repetitive or produce “AI slop”, where models reinforce the same patterns rather than reflecting the diversity of real human-generated information. Cognitive surrender was also mentioned, which means to give up thinking to AI. This is especially damaging when AI is not producing accurate, representative information.</p>
+<p><em>What does model collapse mean for the legitimacy of any AI-produced data interpretation?</em></p>
+<p>The discussion also explored how model collapse could affect the legitimacy of AI-generated interpretations of information. If models increasingly rely on synthetic data, they may begin reinforcing patterns created by earlier AI systems rather than reflecting real-world knowledge.</p>
+<p>Some students compared this to how students are taught to verify sources and not rely solely on platforms like Wikipedia. Similarly, AI outputs should likely be treated as one source of information rather than a definitive authority. This raises concerns that if AI-generated content becomes widespread, models may slowly drift away from accurately representing real human perspectives.</p>
+<p><em>Is there a realistic way to force LLMs to account for the extraordinary samples? How do we prevent history from being erased?</em></p>
+<p>Students discussed whether it is possible to force AI models to preserve rare or unusual data points. One concern was that models trained primarily on probability-based patterns will naturally favor common examples while ignoring rare ones. This could lead to the erasure of niche knowledge, marginalized perspectives, or unusual historical events. Some potential solutions mentioned included curating and filtering training data, watermarking AI-generated content so it can be excluded from training datasets, and preserving archives of human-generated data created before the rise of generative AI. These strategies may help ensure that models continue to learn from diverse human sources rather than only synthetic data.</p>
+<p><strong>Professor Evans&rsquo; comments:</strong>
+Professor Evans is more worried about <em>cultural collapse</em> than <em>model collapse</em>. Generative AI is one factor exacerbating cultural collapse, but it is also a result of centralization of media and economic forces that impact artists and creators.</p>
+<p>Evans pointed out the tension between capturing parts of the distribution that are represented by only a few training examples and avoiding memorization, the topic for the <a href="/s26/blogs/class22">next class</a>.</p>
+<p>One of the slides raised the question of what it means for a source to be &ldquo;legitimate&rdquo;. He compared the legitimacy of AI-generated knowledge to sources like Wikipedia, which intend to capture large amounts of &ldquo;objective&rdquo; human knowledge even when there are disagreements or controversies. In that sense, idealized models can objectively capture and summarize views of humanity, at least inasmuch as they are trained on a corpus that reflects this.</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/plans-for-week-12/">Plans for Week 12</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-01 00:00:00 &#43;0000 UTC" itemprop="datePublished">1 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <h3 id="table-map-for-thursday-2-april-and-tuesday-7-april">Table Map for Thursday, 2 April and Tuesday, 7 April</h3>
+<center>
+<img src="/s26/images/tablemap-april2-7.png" width="70%">
+</center>
+<p>The Blogging Team will have the center table, so Team 2 on Thursday, 2 April and Team 7 on Tuesday, 7 April.</p>
+<h3 id="readings-for-tuesday-7-april">Readings for Tuesday, 7 April</h3>
+<ul>
+<li>Xinyue Liu, Niloofar Mireshghallah, Jane C. Ginsburg, Tuhin Chakrabarty. <a href="https://arxiv.org/abs/2603.20957"><em>Alignment Whack-a-Mole : Finetuning Activates Verbatim Recall of Copyrighted Books in Large Language Models</em></a>. 21 March 2026. [<a href="https://arxiv.org/pdf/2603.20957">PDF</a>] [<a href="https://cauchy221.github.io/Alignment-Whack-a-Mole/">Project Website</a>] [<a href="https://x.com/TuhinChakr/status/2036828039019917627">Twitter Thread</a>]</li>
+</ul>
+<p>Optional additional reading:</p>
+<ul>
+<li>Jessie Wu, <a href="https://technode.com/2026/02/10/bytedance-suspends-seedance-2-0-feature-that-turns-facial-photos-into-personal-voices-over-potential-risks/"><em>ByteDance suspends Seedance 2.0 feature that turns facial photos into personal voices over potential risks</em></a>. TechNode. 10 February 2026.</li>
+</ul>
+<h3 id="plan-for-thursday-9-april">Plan for Thursday, 9 April</h3>
+<p>For the scheduled &ldquo;Midterm&rdquo;, the TAs will lead a class focused around a relevant and interesting video. There will not be any graded exam, but I&rsquo;m sure the class will be very worthwhile!</p>
+<p>Note: Dave will be away Thursday and Friday (so will also not have office hours on Friday this week).</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class20/">Class 20: Project Pitches</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-04-01 00:00:00 &#43;0000 UTC" itemprop="datePublished">1 April 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><strong>Blogging Team [5]</strong>: Yuezhang Chen, Seth Lifland, Grace Kitthanawong, Iman Mohamed, Salonee Verma</p>
+<p><a href="https://www.dropbox.com/scl/fi/t0u46t05jwvvyn15398aa/cs4501ha-s26-class20.pdf?rlkey=w73vubklcg7fw3r5mu1echyzk&amp;e=1&amp;dl=0">Slides</a></p>
+<h1 id="class-updates">Class Updates</h1>
+<p>Following up on a question in the previous class, Professor Evans took us through the landscape of social media class action lawsuits. There are many various firms setting up these lawsuits against social media companies, and it will be interesting to see how they shape public perception. Lawsuits helped change the perception of tobacco and since the 1980s there has been a dramatic reduction in smoking and consequent improvements in public health, so it’s possible they could do the same today.</p>
+<p>We also discussed the Anthropic vs DoW case, as there was a preliminary injunction recently granted. This generally means that the DoW currently (and perhaps temporarily) won’t be able to continue with their designation of Anthropic as a supply chain risk, and all that entails, until the court issues their final ruling. Judge Rita Lin has been assigned to the case, and <a href="https://cand.uscourts.gov/sites/default/files/standing-orders/RFL-CivilStandingOrder_3-16-2026_0.pdf">does not like long PowerPoint presentations</a>.</p>
+<h1 id="project-pitches">Project Pitches</h1>
+<h2 id="amber">Amber</h2>
+<p>Project team Amber presented first, titled: “A Model’s Ethical Variability”. The team is investigating the ways in which different LLMs will change their responses in important ways when prompted differently, with a specific emphasis on ethical and moral situations. The results across many different models will ultimately be compiled into a compelling data visualization.</p>
+<h2 id="jade">Jade</h2>
+<p>Project team Jade then presented their work on &ldquo;Autonomous Game Playing: Terminal”, which aims to test how adjusting different parameters can affect a model&rsquo;s strategy in the game Terminal. The project is showcasing how small changes to reward functions can cause large differences in model behavior, which generalizes to real use cases. So far, they have found that tweaking aggression level has a large impact on model win rate, with multiple sweet spots at very low aggression and at medium aggression.</p>
+<h2 id="cyan">Cyan</h2>
+<p>Project team Cyan is exploring the nature of political content moderation among LLMs. They are curious about whether LLMs are actually the objective sources that they present themselves as. To do this, they used DeepL, an AI translation platform, to translate 225 political prompts across 10 languages, observing the difference in outputs. They plan to compile their observations using cluster maps and charts to visualize the difference in alignment across languages.</p>
+<h2 id="ember">Ember</h2>
+<p>Team Ember presented their project exploring AI in Hiring. They are building ResumeSimulator, an educational tool that will screen sample resumes to maximize understanding of what happens during resume screening. Their goal is to make the hiring process more transparent and help people understand why their resumes may be filtered out before reaching a recruiter. They are focusing on five common resume evaluation metrics used in automated hiring systems, and the tool will allow users to upload resumes for feedback. Their next steps include integrating more research while polishing the user experience.</p>
+<h2 id="hazel">Hazel</h2>
+<p>Project Team Hazel presented “May I AI?”, an exploration into the effects of AI on everyday social writing. They were guided by their curiosity about how laypeople with little existing AI knowledge experience AI integration within their personal life and communication methods. They plan to interview thirty people, exploring their relationships with AI in the field of social communication with a personalized survey structure, and will aggregate their research into three Substack articles. So far, most have stated that they do not appreciate AI-generated writing in personal settings.</p>
+<h2 id="indigo">Indigo</h2>
+<p>Team Indigo presented “Competing Futures”. They were motivated by the overwhelming amount of information available on important actors, events, and incentives which could affect our future. By clarifying how all of these vastly different scenarios could impact society, people can get an idea of what the current landscape looks like, and what the future might become. In order to showcase their research, they will create a game which people can play to get a better idea of how possible futures might look different and how different events and assumptions will impact the likely future.</p>
+<h2 id="bisque">Bisque</h2>
+<p>Team Bisque presented “Data Centers in Orbit” featuring a three episode podcast. Since solar energy is so much more available and efficient in space, several credible groups have proposed putting data centers in space. The team is planning to interview people with different perspectives, including the person at UVA in charge of building UVA’s 72 million dollar data center expansion project. Each episode will cover a topic in regulation, environment, and economic feasibility. The results will be presented in an interactive website.</p>
+<h2 id="garnet">Garnet</h2>
+<p>Team Garnet’s project is on AI and Deskilling in Education. AI has a growing presence in education and there is a risk that many students become overreliant on AI. Garnet wants to understand the long-term impacts of using AI in school. They found a UK study of varying ages surveyed how frequently do they use AI which reveals AI might impact student’s critical thinking. They are working on a research paper and plan to turn it into a website.</p>
+<h2 id="dahlia">Dahlia</h2>
+<p>Team Dahlia’s project “Is AI Art ‘Real’ Art?” explores how perceptions of art change when people learn it was created with AI, exploring resistance to AI-generated work and its place in art. The next step is an interactive website with interviews and guided questions to capture viewer perspectives. A key finding is that tools like Google Gemini embed AI-detectable watermarks in their outputs.</p>
+<h2 id="fushia">Fushia</h2>
+<p>Team Fushia’s project “Unskilled to Autofilled” explores whether AI can generate secure web applications by testing AI-built websites for vulnerabilities and identifying common security flaws. Early findings show that models like Claude Sonnet often use outdated dependencies and default to frameworks like Flask, producing functional but insecure sites that are prone to security vulnerabilities. Multiple models, including Sonnet, Gemini, and ChatGPT, were tested, revealing that while all can build working websites, their quality and design vary, with some producing more polished results than others.</p>
+<h1 id="professor-evanss-feedback">Professor Evans’s Feedback</h1>
+<p>After all the teams had gone, Professor Evans provided the class with some advice and final feedback, emphasizing that teams should take notice of certain aspects of the presentations they have seen from other teams. Many had great ideas and slides that worked really well, so people should think about how to incorporate effective approaches they see from others into their own presentations. But, there were also slides and presentations that didn&rsquo;t work as well, and it is good to learn from observing others&rsquo; presentations why a presentation is ineffective or unpleasant and to learn to avoid things that didn&rsquo;t work in your own presentations.</p>
+<p>He highlighted the value of using screen space effectively, and encouraged groups to use it in the most useful way, such as having a large image that fills most of the screen rather than having 80% of the screen space unused.</p>
+<p>As a reminder, we discussed some ways to make better presentations in <a href="/s26/blogs/class14">Class 14</a>, and if you haven&rsquo;t already watched it, please watch
+Patrick Henry Winston&rsquo;s <a href="https://www.youtube.com/watch?v=Unzc731iCUY"><em>How to Speak</em></a> talk.</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/class-20/">Class 20</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-03-31 00:00:00 &#43;0000 UTC" itemprop="datePublished">31 March 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <h2 id="project-pitches">Project Pitches</h2>
+<p><a href="https://www.dropbox.com/scl/fi/t0u46t05jwvvyn15398aa/cs4501ha-s26-class20.pdf?rlkey=w73vubklcg7fw3r5mu1echyzk&amp;dl=0"><strong>Class 20 Slides</strong> (PDF)</a></p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/class-20/">Class 20</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-03-31 00:00:00 &#43;0000 UTC" itemprop="datePublished">31 March 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <h2 id="project-pitches">Project Pitches</h2>
+<p><a href="https://www.dropbox.com/scl/fi/t0u46t05jwvvyn15398aa/cs4501ha-s26-class20.pdf?rlkey=w73vubklcg7fw3r5mu1echyzk&amp;dl=0"><strong>Class 20 Slides</strong> (PDF)</a></p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class19/">Class 19: Creativity II</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-03-26 00:00:00 &#43;0000 UTC" itemprop="datePublished">26 March 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><strong>Blogging Team 1</strong>: Amanda Appiah-Yeboah, Srikar Bangaru, Sarah Francis, Tristan Grubbs, Matthew Janicki</p>
+<h1 id="news-meta-and-google-rulings">News: Meta and Google Rulings</h1>
+<p><strong>Presented by Professor Evans</strong></p>
+<h2 id="articles">Articles</h2>
+<ul>
+<li>C. Cameron. <a href="https://www.scientificamerican.com/article/jury-finds-meta-and-youtube-negligent-in-landmark-federal-social-media/"><em>Jury finds Meta and YouTube negligent in landmark social media addiction case</em></a>. Scientific American, 1 April 2026.</li>
+<li>A. Williams. <a href="https://lamag.com/technology/meta-google-face-big-tobacco-moment-after-landmark-social-media-addiction-trial-loss/"><em>Meta, Google face big tobacco moment after trial loss</em></a>. Los Angeles Magazine, 26 March 2026.</li>
+<li>Bobby Allyn. <a href="https://www.npr.org/2026/03/25/nx-s1-5746125/meta-youtube-social-media-trial-verdict"><em>Jury finds Meta and Google negligent in social media harms trial</em></a>. National Public Radio, 25 March 2026.</li>
+</ul>
+<center>
+<img width="80%" src="/s26/images/Meta_ruling.png" width=70% alt="Meta ruling, February 19th"></img>
+<p><strong>Mark Zuckerberg leaves the Courthouse after defending Meta on 19 February 2026</strong></p>
+</center>
+<p>The professor opened class by discussing the landmark ruling holding Meta and YouTube liable for causing social media addiction, a long-debated topic that will be discussed in courts across the United States over the coming years. This court case occurred in the L.A. courts, where a jury ruled in favor of a young user who claimed the addictive design features led to mental health distress.</p>
+<p>News outlets have drawn parallels to trials against Big Tobacco in the late 20th century. In the 1999 case United States v. Philip Morris, tobacco companies were found liable for deception aimed at hiding the health risks of cigarettes. In both cases, selling addictive products is not illegal, but intentionally downplaying the addictive nature of products is. Even more similar to today&rsquo;s social media companies, the tobacco companies were found to be intentionally marketing their addictive products to children as well as designing their products to maximize addiction.</p>
+<p>For large tobacco companies, these cases were deeply harmful, costing them billions of dollars in damages to millions of Americans. All of this was enabled by the 1994 case State of Minnesota v. Philip Morris, which forced key tobacco industry documents to be released. This 1994 case is what seems most similar to the case against Meta and Google.</p>
+<p>In response to the verdict, Google went the route of claiming YouTube is actually a streaming platform, not a social media site. Meta has made it known they look to appeal the ruling. Neither company wants to accept the verdict even though that actual damage amount is relatively low, fearing the legal precedent that would be set for the future. This case has established a roadmap for future similar cases and is likely to start a wave of more cases set against Big Tech.</p>
+<h1 id="lead-creativity">Lead: Creativity</h1>
+<p><strong>Presented by Team 9: <a href="https://docs.google.com/presentation/d/1rfxkyhJi-tMCdncMSBQs-Q8i1Wt0k8I_prvqTHezagU/edit?usp=sharing">Slides</a></strong></p>
+<h2 id="readings">Readings</h2>
+<ul>
+<li>
+<p><a href="https://radiolab.org/podcast/91515-musical-dna/"><em>Musical DNA</em></a> (RadioLab, 19 August 2010). [<a href="https://radiolab.org/podcast/91515-musical-dna/transcript">Transcript</a>]</p>
+</li>
+<li>
+<p>David Cope, <a href="/s26/docs/cope1999.pdf"><em>Facing the Music: Perspectives on Machine-Composed Music</em></a>. Leonardo Music Journal, 1999.</p>
+</li>
+<li>
+<p>Ted Chiang, <a href="/s26/docs/chiang-art.pdf"><em>Why A.I. Isn&rsquo;t Going To Make Art</em></a>, The New Yorker, 31 August 2024. [<a href="/s26/docs/chiang-art.pdf">PDF</a>] [<a href="https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art">Web Link</a>]</p>
+</li>
+<li>
+<p>Douglas Hofstadter organized a symposium on AI and creativity in 1997. You can see all 15 videos here: <a href="https://media.dlib.indiana.edu/collections/sq87bz201">https://media.dlib.indiana.edu/collections/sq87bz201</a>.</p>
+</li>
+</ul>
+<p>Following the discussion about the social media ruling, Team 9 began their presentation on AI and creativity by having the class listen to a piece from David Cope’s EMI algorithm in the style of Mozart. The class was first instructed to listen to the piece while closing their eyes, then afterwards we watched a video of a live performer playing a section of the piece on the cello.</p>
+<p>The live performance was intense, and the purpose of this comparison was to see if we felt something different from watching the live human musician. Opinions were varied, with some people much preferring the emotion and passion of the human performer, while others preferred focusing on the music itself with closed eyes.</p>
+<p>Afterwards, we discussed the differences between AI and humans creating art, and how human art is affected by the creator’s experiences and struggles. AI art cannot have experiences the way a human can, and therefore experiences cannot exactly be reflected in its art.</p>
+<p>We were then given a quote by Ted Chiang to think on, which stated:</p>
+<blockquote>
+<p><em>We are all products of what has come before us, but it’s by living our lives in interaction with others that we bring meaning into the world.That is something that an auto-complete algorithm can never do, and don’t let anyone tell you otherwise.</em></p>
+</blockquote>
+<p>Humans bring meaning into the world through their interactions with other people, according to Chiang.</p>
+<p>We then considered how AI creates meaning, and if it really interacts with humans the same way other humans do.</p>
+<p>The next activity had the class drawing to the prompt: “Draw a kitchen table, ready for dinner. It has plates, napkins, utensils and cups.” After we finished drawing, we shared out and then looked at how AI drew this prompt.</p>
+<center>
+<img src="/s26/images/AI_Drawn_Table.png" width=70% alt="AI-drawn table"></img>
+<p><strong>AI-generated image responding to the aforementioned prompt.</strong></p>
+</center>
+<p>While human art has many different merits to it, AI art is definitely a lot faster than we are, and much more skilled than the average human is at drawing. After that, our next prompt was simply: “Draw a really good day.” This prompt demonstrated how varied human perspective is, as there were countless different interpretations of a “good day”.</p>
+<center>
+<img src="/s26/images/Human_Drawn_Table.png" width=70% alt="Human drawn table"></img>
+<p><strong>Sarah&rsquo;s interpretation of a really good day.</strong></p>
+</center>
+<p>Our last activity was trying to replicate a painting by Melissa McKinnon using AI tools. It was a challenge to describe such a vibrant and imaginative painting for a prompt, but many groups came very close to recreating it. The class concluded after we all shared and briefly discussed our attempted recreations.</p>
+<h1 id="additional-sources">Additional sources:</h1>
+<ul>
+<li>Opus Cope: An Algorithmic Opera. (2021, March 1). Special features: Virtual Mozart - Rondo Capriccio [Video]. YouTube. <a href="https://www.youtube.com/watch?v=hdHLGqDWpPo">https://www.youtube.com/watch?v=hdHLGqDWpPo</a></li>
+</ul>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/class-19/">Class 19</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-03-26 00:00:00 &#43;0000 UTC" itemprop="datePublished">26 March 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><a href="https://www.dropbox.com/scl/fi/0b9zd6ks2hxw6f2o3y08u/cs4501ha-s26-class19.pdf?rlkey=k72p21atmleqk6ibdvr4rieig&amp;dl=0"><strong>Class 19 Slides</strong> (PDF)</a></p>
+<p>Some articles on the social media case:</p>
+<ul>
+<li>
+<p>Wall Street Journal, <a href="https://www.wsj.com/tech/do-back-to-back-courtroom-losses-herald-metas-big-tobacco-moment-57e6f227?st=QTDgtv&amp;reflink=desktopwebshare_permalink"><em>Do Back-to-Back Courtroom Losses Herald Meta’s ‘Big Tobacco’ Moment?</em></a>, 25 March 2026.</p>
+</li>
+<li>
+<p>Kaitlyn Tiffany, The Atlantic, <a href="https://www.theatlantic.com/technology/2026/03/landmark-verdict-against-meta-and-google/686536/?gift=Ad3TldvErXJE-DOS1pcmF-ac0x4Doxz2O-TC6GJkbT8&amp;utm_source=copy-link&amp;utm_medium=social&amp;utm_campaign=share"><em>A Legal Decision That Could Change Social Media</em></a>. 25 March 2026.</p>
+</li>
+<li>
+<p>New York Times, <a href="https://www.nytimes.com/2026/03/25/technology/social-media-trial-verdict.html"><em>Meta and YouTube Found Negligent in Landmark Social Media Addiction Case</em></a>. 25 March 2026.</p>
+</li>
+</ul>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/readings-for-week-11-pitches-and-collapse/">Readings for Week 11: Pitches and Collapse</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-03-25 00:00:00 &#43;0000 UTC" itemprop="datePublished">25 March 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <h3 id="plan-for-tuesday-31-march">Plan for Tuesday, 31 March</h3>
+<p>Each project team will be expected to give a brief pitch (no more than two minutes) for your project.</p>
+<p>If you would like to use slides for this or show a website, send me a link before <strong>9pm on Monday</strong> (March 30).</p>
+<p>You should not have more than 4 slides (not counting a title slide), and no slide should contain more than 10 words, unless you have a very good reason for violating either of these guidelines, in which case, you should explain it in your email with the link.</p>
+<p>If you missed the class where I talked about presentations, please review <a href="/s26/blogs/class14/">Class 14</a>.</p>
+<p>For your project pitches on Tuesday, I would recommend (unless your team thinks something different is appropriate for your project):</p>
+<ol start="0">
+<li>
+<p>Title slide with your project title and your names.</p>
+</li>
+<li>
+<p>Clear statement of the problem, story that motivates your idea</p>
+</li>
+<li>
+<p>Explain/show what you are actually doing</p>
+</li>
+<li>
+<p>Describe the most interesting thing you have found or done so far.</p>
+</li>
+<li>
+<p>(If not obvious from 1–3) What you are planning to do for the rest of the project.</p>
+</li>
+</ol>
+<p>It is not necessary for everyone on the team to speak (and probably not advisable to have more than 2 people speak in a two-minute presentation), but everyone on the team can help answer questions.</p>
+<h3 id="reading-for-thursday-2-april">Reading for Thursday, 2 April</h3>
+<ul>
+<li>Ilia Shumailov, Zakhar Shumaylov, Yiren Zhao, Nicolas Papernot, Ross Anderson and  Yarin Gal. <a href="/s26/docs/model-collapse-2024.pdf"><em>AI models collapse when trained on recursively generated data</em></a>. Nature, July 2024.</li>
+</ul>
+<p>Don&rsquo;t worry if you don&rsquo;t have the mathematical background to understand the technical parts of the &ldquo;Theoretical intuition&rdquo;, but you should get an understanding of what they mean at a high level.</p>
+<p>The paper below is optional, but I&rsquo;m expecting the lead team to summarize its key points:</p>
+<ul>
+<li>Rylan Schaeffer,  Joshua Kazdan, Alvan Caleb Arulandu, and Sanmi Koyejo. <a href="https://arxiv.org/pdf/2503.03150"><em>Position: Model collapse does not mean what you think</em></a>, 2025.</li>
+</ul>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class18/">Class 18: AI and Creativity</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-03-24 00:00:00 &#43;0000 UTC" itemprop="datePublished">24 March 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><strong>Blogging Team 12</strong>: Spencer Cook, Qiaojing Huang, Sonika Modur, Witt Smith, Kayla Sprincis</p>
+<p><a href="#lead-ai-and-creativity"><strong>Lead Topic: AI and Creativity</strong></a></p>
+<h1 id="news-ai--looksmaxxing">News: AI &amp; Looksmaxxing</h1>
+<p><strong>Presented by Team 2: <a href="/s26/docs/class18_news.pdf">Slides</a></strong></p>
+<p>For the news presentation for class 18 Team 2 discussed the impact of AI on beauty standards and its involvement in a social media trend called “looksmaxxing”. This refers to taking extreme measures to improve perceived physical appearance.</p>
+<p>The use of AI to judge appearance and rate attractiveness can be detrimental. Its ease of access and high integration in current society allows vulnerable individuals, such as children, to gain a negative perception of themselves and others, perpetuating the cycle of objectification and reinforcing harmful beauty standards. One of the main issues lies in the type of data that is used to train these facial-recognition models. A study on the impact of racial distribution in facial-recognition training data looked at one widely used dataset, MS1MV3, and found that it <a href="https://openaccess.thecvf.com/content/WACV2023W/DVPBA/papers/Kolla_The_Impact_of_Racial_Distribution_in_Training_Data_on_Face_WACVW_2023_paper.pdf?utm_source=chatgpt.com">was 76.3% Caucasian, 14.5% African, 6.6% Asian, and 2.6% Indian</a>. This skew in representation creates a bias in the AI that likely makes it more receptive to Eurocentric features and facial proportions. Because standards of attractiveness are often tied to perceived normativity(<a href="https://pubmed.ncbi.nlm.nih.gov/15376799/">the closer the face is to the group average, the more attractive it will read</a>), AI trained more heavily on one racial group will see that group&rsquo;s features, proportions, and symmetry as the average for human faces in general. When members outside that racial category then use that AI model to rate their pictures, it will likely evaluate them based on closeness to that standard, further perpetuating Eurocentric beauty standards on non-European faces and reinforcing harmful ideas linked to eugenics and white supremacy.</p>
+<center><img src="/s26/images/class18_cats.png" width=50% alt=""></img>  
+<p><em>Figure 1: Cats from <a href="/s26/docs/class18_news.pdf">Team 2 Presentation</a></em></p>
+</center>
+<p>As part of their presentation, Team 2 had a poll to asking which cat is the most “attractive” and instructed an AI to do the same. It involved several images of very similar cats, as seen in Figure 1, and showed how arbitrary the selection process was. The AI attempted to justify its selection with reasons based on symmetry and aesthetic cohesion.</p>
+<p>The class then moved into discussing whether there is an appropriate or ethical way to use AI to rate attractiveness. The majority of the class agreed that there is not an ethical way to do so. Classmates brought up points about how there are cultural differences in what is attractive, and AI is not going to understand or account for that. Many thought it is not psychologically healthy for people to hyper-obsess about their appearance and compare themselves to these beauty standards. The discussion touched on how the younger generations are using AI for this purpose, with many people expressing disappointment at the fact. Some students had a more neutral viewpoint on the topic and shared that they did not think it was necessary or that it would be somewhat in vain to ban the technology, especially since there are already many other outlets enforcing the beauty standard, such as movies, magazines, and social media.</p>
+<p>Team 2 concluded their presentation by discussing potential solutions. This included introducing social media regulations, which is already being done in some countries (including age restrictions in Australia).</p>
+<h1 id="lead-ai-and-creativity">Lead: AI and Creativity</h1>
+<p><strong>Presented by Team 8: <a href="/s26/docs/class18_lead.pdf">Slides</a></strong></p>
+<h2 id="reading-and-media">Reading and Media</h2>
+<ul>
+<li><a href="https://radiolab.org/podcast/91515-musical-dna/"><em>Musical DNA</em></a> (RadioLab, 19 August 2010)</li>
+<li>David Cope, <a href="/s26/docs/cope1999.pdf"><em>Facing the Music: Perspectives on Machine-Composed Music</em></a>. Leonardo Music Journal, 1999.</li>
+<li>Ted Chiang, <a href="/s26/docs/chiang-art.pdf"><em>Why A.I. Isn’t Going To Make Art, The New Yorker</em></a>, 31 August 2024. [<a href="/s26/docs/chiang-art.pdf">PDF</a>] [<a href="https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art">Web Link</a>]</li>
+</ul>
+<h2 id="discussion">Discussion</h2>
+<p>Team 8 started off their presentation by discussing <em>Musical DNA</em> and <em>Facing the Music</em>. Both pieces of media discussed David Cope and his program EMI. This is a program that generates music in the style of a selected composer through identifying patterns in their pieces.</p>
+<p>EMI and its creator faced a backlash when it first came out and in modern times. Many of the complaints included a feeling of betrayal at finding out the music was computer generated. Cope argued that the emotion involved with music is from yourself not the composer.</p>
+<p>The last reading discussed was <em>Why A.I. Isn’t Going To Make Art</em> by Ted Chiang. This piece argued that art is subjective and from your own experiences. It pushed that AI is not capable of ideas and cannot create art.</p>
+<p>Team 2 introduced a live quiz to determine if the class is able to tell the difference between human and AI generated music. There were ten questions and each involved two short clips, where one was human made and the other was AI generated. The clips can be found <a href="https://www.youtube.com/watch?v=RDOJJrOJ0Zs">here</a>.</p>
+<p>The overall class correctness was 56% (there was one pair where 100% of the class correctly identified which was AI, bu essentially random guessing or worse performance on the others), which shows that people mostly could not identify the origin of the samples. During the game many commented that all samples sounded average and a “mush” of all music. Those that were more successful claimed that they were searching for which piece sounded more generic.</p>
+<p>To start the discussion the class was then prompted to generate a word on how they each felt art is defined, which was then displayed in a word cloud. Common words included connection, human, expression, process, emotion, creativity, and electric. During the discussion, students argued that we should push creative tasks to be human endeavors and leave menial ones for AI.</p>
+<p>The main argument against AI was its lack of sentience and need for training data involving the scraped work of others. Those with a more positive outlook on AI art credit that it has been misused as a shortcut for financial means, but there is a way to pursue it that is more genuine. Some questioned if it is even productive to try to define art since it is heavily based on the experience of the artist and the audience.</p>
+<p>Then Team 2 asked if EMI’s output is different from asking a human composer to write a piece in another’s style. The core of the question lies in humans being influenced by their surroundings and not truly being original when creating. Those in opposition felt that humans interpreted their influences with emotion while AI reads the input as data. Those more positive on AI agreed that the process to create the piece may be different, but the end product would be mostly the same. They encouraged peers to stop centering the process and focus on the music. They also cited that AI would make the process faster. The opposition responded by asking if we want our art to be technically correct or human.</p>
+<p>The final question presented to the class was if complete originality was possible, either for humans or computers. The class generally agreed that humans are constantly building on previous foundations, and that this also applies to computers. Some pointed out that people don’t always value originality, and often just want consistency.</p>
+<p>The class was concluded by Professor Evans giving his own take on the content. He thinks that this is a topic that gets people emotional as art is core to human experience. Even if AI can produce outputs that are indistinguishable from human-produced art, we do (and should) care about who is behind the art that we experience.</p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/class-18/">Class 18</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-03-24 00:00:00 &#43;0000 UTC" itemprop="datePublished">24 March 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><a href="https://www.dropbox.com/scl/fi/h37zgazfsn9q81vbyxie2/cs4501ha-s26-class18.pdf?rlkey=nrjjq0wmb1dp9s1e46fwx1j8u&amp;st=qikwn3xv&amp;dl=0"><strong>Class 18 Slides</strong> (PDF)</a></p>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+    <h1><a href="/s26/blogs/class17/">Class 17: Universal Basic Income</a></h1>
+<div class="post-metadata">
+  <span class="post-date">
+    <time datetime="2026-03-23 00:00:00 &#43;0000 UTC" itemprop="datePublished">23 March 2026</time>
+  </span>
+  
+</div>
+
+      <div class="post-body" itemprop="articleBody">
+        <p><strong>Blogging Team [3]</strong>: Kate McCray, Lara Mahajan, Shreeja Tangutur, Mandy Le, Lily Egenrieder</p>
+<h2 id="news-2025-turing-award--quantum-cryptography">News: 2025 Turing Award &amp; Quantum Cryptography</h2>
+<p><a href="https://www.dropbox.com/scl/fi/widoyn6lalsj8wq0r17pv/cs4501ha-s26-class17.pdf?rlkey=vkzen2akyuka09meizenkrq9h&amp;e=2&amp;dl=0">Slides</a></p>
+<p><strong>Presented by:</strong> Professor David Evans</p>
+<h3 id="articles">Articles</h3>
+<ol>
+<li>
+<p>Wiesner, S. (1983). <em>Conjugate Coding</em>. ACM SIGACT News, 15(1).<br>
+<a href="/s26/docs/quantum1983.pdf">PDF</a></p>
+</li>
+<li>
+<p>Metz, C. (2026, March 18). <em>Turing Award Goes to Inventors of Quantum Cryptography</em>.<br>
+The New York Times.<br>
+<a href="https://www.nytimes.com/2026/03/18/technology/turing-award-winners-quantum-cryptography.html">https://www.nytimes.com/2026/03/18/technology/turing-award-winners-quantum-cryptography.html</a></p>
+</li>
+<li>
+<p>Brubaker, B. (2026, March 18). <em>Quantum Cryptography Pioneers Win Turing Award</em>.<br>
+Quanta Magazine.<br>
+<a href="https://www.quantamagazine.org/quantum-cryptography-pioneers-win-turing-award-20260318/">https://www.quantamagazine.org/quantum-cryptography-pioneers-win-turing-award-20260318/</a></p>
+</li>
+<li>
+<p>Levy, S. (2026, March 18). <em>A Quantum Leap for the Turing Award</em>.<br>
+Wired.<br>
+<a href="https://www.wired.com/story/a-quantum-leap-for-the-turing-award/">https://www.wired.com/story/a-quantum-leap-for-the-turing-award/</a></p>
+</li>
+<li>
+<p>Srividya, B. V., &amp; Sasi, S. (2021). <em>Polarization of photons</em> [Figure 2]. In An emphasis on quantum cryptography and quantum key distribution. IntechOpen.    <a href="https://www.researchgate.net/figure/Polarization-of-photons_fig2_349445239">https://www.researchgate.net/figure/Polarization-of-photons_fig2_349445239</a></p>
+</li>
+</ol>
+<hr>
+<h3 id="understanding-quantum-cryptography">Understanding Quantum Cryptography</h3>
+<p>Quantum cryptography (better called &ldquo;quantum key distribution&rdquo;) is often described as the &ldquo;future of secure communication&rdquo;, but in reality it is a brilliant idea that does not solve any real problem.</p>
+<p>At its core are strange properties of quantum physics: light behaves as both a wave and a particle, and exists in multiple states at once (superposition) until observed. When measured, it randomly collapses into a single state based on a probability distribution. This unpredictability is reinforced by the quantum uncertainty principle, which states that the more precisely you know one property of a particle (like position), the less you can know about another (like momentum).</p>
+<p>As a result, quantum information cannot be perfectly copied (known as the “no-cloning” principle) unlike classical bits, which can be duplicated exactly.</p>
+<p>Photons also have polarization (often described as “spin”), and by passing them through vertical, horizontal, or angled filters, we can encode information.</p>
+<center>
+<img src="/s26/images/photons.png" width=60% alt=""></img><br>
+Source: Bharadwaja, S. (2021). An Emphasis on Quantum Cryptography and Quantum Key Distribution
+</center>
+<p>A vertically polarized photon will always pass through a vertical filter but never through a horizontal one, while a 45° filter only lets it pass with 50% probability. If you send a stream of photons, about half will pass through half-mismatched filters. After passing through a filter, the photon adopts the filter’s polarization. This ability to control and test photon polarization is what makes quantum encoding possible.</p>
+<p>These ideas led to the concept of quantum money, banknotes encoded with a secret sequence of photon polarizations known only to the bank. To authenticate a note, the bank uses matching filters (vertical, horizontal, or angled). Correctly aligned photons pass with near 100% accuracy, while diagonal ones pass about 50%, creating a recognizable pattern.</p>
+<p>The key property is that you cannot measure the sequence without disturbing it, any attempt to copy or learn it destroys the information. Even if a photon passes through a filter, you cannot tell whether it was correctly aligned or just passed by chance. The bank, which knows the correct polarization of the photons on the note, can authenticate the note by aligning the filters appropriately. Note that
+authentication destroys the note.  This makes quantum money theoretically unforgeable! It is, however, completely impractical, since it is difficult to maintain photons in their state.</p>
+<p>A similar idea results in Quantum Key Distribution (QKD), where two parties share a secret sequence of polarization filters to securely communicate. Any eavesdropping introduces detectable errors because measurement alters the photons. Still, QKD requires expensive, specialized infrastructure, is sensitive to noise and distance, and doesn&rsquo;t solve any problem that isn&rsquo;t well solved by asymmetric cryptography. As a result, despite heavy investment, quantum cryptography is appealing in theory but of limited value in practice (although there have been companies selling it and much investment by governments who have excessive distrust of asymmetric cryptography on it).</p>
+<hr>
+<h2 id="lead-team-presentation-ai-automation-and-universal-basic-income">Lead Team Presentation: AI, Automation, and Universal Basic Income</h2>
+<p><strong>Presented by Group 7</strong>: <a href="https://docs.google.com/presentation/d/1IHQ2mNCiK1Zhkc0y5FjKCvQ_xsgEhsYlxHavihtIvzU/edit?slide=id.p#slide=id.p">Slides</a></p>
+<h3 id="articles-1">Articles</h3>
+<ol>
+<li>
+<p>Heller, N. (2018). <em>Who Really Stands to Win from Universal Basic Income?</em><br>
+The New Yorker.<br>
+<a href="https://www.newyorker.com/magazine/2018/07/09/who-really-stands-to-win-from-universal-basic-income">https://www.newyorker.com/magazine/2018/07/09/who-really-stands-to-win-from-universal-basic-income</a></p>
+</li>
+<li>
+<p>Rodriguez, M. (2026). <em>Universal Basic Income Is Already Here</em>.<br>
+LinkedIn.<br>
+<a href="https://www.linkedin.com/pulse/universal-basic-income-already-here-miguel-rodriguez-pmvve/">https://www.linkedin.com/pulse/universal-basic-income-already-here-miguel-rodriguez-pmvve/</a></p>
+</li>
+<li>
+<p>Cheng, D. (2024). <em>What You Really Mean When You Claim to Support UBI for Job Automation</em>.<br>
+LessWrong.<br>
+<a href="https://www.lesswrong.com/posts/8CY9TCK2oaGPrDheY/what-you-really-mean-when-you-claim-to-support-ubi-for-job">https://www.lesswrong.com/posts/8CY9TCK2oaGPrDheY/what-you-really-mean-when-you-claim-to-support-ubi-for-job</a></p>
+</li>
+</ol>
+<hr>
+<h3 id="what-is-universal-basic-income">What Is Universal Basic Income?</h3>
+<p>“Robots, we are told, will drive us from our jobs.” This concern, highlighted by Nathan Heller in The New Yorker, reflects a growing reality: as artificial intelligence and automation advance, they may significantly reduce the demand for human labor. Tasks that once required human effort, from data processing to customer service and even creative work, are increasingly being handled by machines. While technological progress has always reshaped the workforce, AI raises the stakes by potentially replacing not just manual labor, but also high-skill, white-collar jobs. This shift creates an urgent question: <em>if fewer people are needed to work, how will people earn a living?</em></p>
+<p>The team discussed Universal Basic Income (UBI) as a proposed solution which is defined as a fixed payment given to every adult regardless of income or employment status with no work requirement. The idea is simple: provide a financial safety net that ensures everyone can meet basic needs in an economy where stable jobs may no longer be guaranteed.</p>
+<p>An argument in support that was discussed is that it could fundamentally improve how people live and make decisions. Chris Hughes notes,</p>
+<blockquote>
+<p>“The further you get from subsistence, the easier it is to ask fundamental questions like: what do I want, and how do I get it?”</p>
+</blockquote>
+<p>When people are not constantly worried about survival, they gain the freedom to pursue education, care for family, start businesses, or explore meaningful work beyond just earning money. Contrary to common fears, real-world UBI pilot programs show that people do not waste unconditional cash; instead, they tend to invest in their futures, support their families, and make more stable long-term plans. This challenges the traditional assumption that guaranteed income reduces motivation.</p>
+<p>As AI generates enormous wealth, often concentrated among those who build and own these technologies, UBI offers a way to redistribute some of that value more broadly across society. Related ideas like Universal Basic Capital (UBC) go even further, suggesting that people should not only receive income but also share ownership in the assets that generate wealth. As automation continues to expand, the urgency of these discussions grows: UBI is no longer just a theoretical concept, but a potential response to a rapidly changing economic reality.</p>
+<h2 id="criticisms-of-ubi">Criticisms of UBI</h2>
+<p>The presentation next pivoted to discussing the criticisms of Universal Basic Income. One major argument comes from Nicolas Berggruen and Nathan Gardels, who state that “UBI… does not alter the dynamic of inequality.” The idea is that simply redistributing income equally doesn’t change the deeper structures that create inequality in the first place.</p>
+<p>Another common criticism is more emotional: “Junkies, alcoholics, scam artists — do we really want to hand these people monthly checks?” This reflects a broader fear that guaranteed income could reduce the incentive to work. If people can survive on UBI alone, some argue they may choose not to work at all. On the employer side, businesses may feel less pressure to raise wages if workers already have a financial cushion.</p>
+<center>
+<img src="/s26/images/income.png" width=60% alt=""></img><br>
+Rodríguez, M. (2023). Universal Basic Income: Is It Already Here?. <br>
+<p>Source: <a href="https://www.linkedin.com/pulse/universal-basic-income-already-here-miguel-rodriguez-pmvve/">Linkedin</a></p>
+</center>
+<p>Funding UBI is another major challenge. One estimate from The New Yorker suggests that giving every American $1,000 a month would cost $3.9 trillion, roughly equal to the entire federal budget. That level of spending raises huge questions about sustainability and long‑term economic impact.</p>
+<h3 id="discussion-question-how-do-we-solve-these-problems">Discussion Question: How Do We Solve These Problems?</h3>
+<p>The class discussed several possible solutions and alternatives. One issue is corporate offshoring, where companies move overseas to avoid higher taxes or regulations, which would make funding UBI even harder.</p>
+<p>Another idea was shifting the focus from UBI to universal healthcare, which most developed countries already have. Universal healthcare benefits everyone equally, whereas UBI gives proportionally more help to lower‑income individuals. Some students argued that healthcare might be a more equitable starting point.</p>
+<p>UBI might only become politically viable after a major crisis. For example, mass unemployment caused by automation. Without such a shock, the political will might not be there.</p>
+<p>Another alternative raised was negative income tax, where only people below a certain income threshold receive money from the government. This avoids giving money to people who don’t need it and shifts more of the tax burden to high earners (e.g., those making over ~$500,000).</p>
+<p>The team then summarized some real‑world UBI pilot programs:</p>
+<ul>
+<li>Stockton, CA: $500/month to low‑income residents → recipients were more likely to find full‑time jobs.</li>
+<li>Finland: payments to unemployed individuals → little change in unemployment.</li>
+<li>India &amp; Uganda: village‑level cash transfers → increased entrepreneurship and earnings.</li>
+<li>Kenya: large‑scale UBI → major improvements in stability and well‑being.</li>
+</ul>
+<center>
+<img src="/s26/images/tax.png" width=60% alt=""></img><br>
+LessWrong Community. (n.d.). What You Really Mean When You Claim to Support UBI for Job Loss.
+<p>Source: <a href="https://www.lesswrong.com/posts/8CY9TCK2oaGPrDheY/what-you-really-mean-when-you-claim-to-support-ubi-for-job">Lesswrong</a></p>
+</center>
+<p>Across all programs, the most consistent benefits were lower stress and financial anxiety, higher life satisfaction, better ability to plan for the future, improved health and education outcomes (especially in developing regions). This demonstrated how UBI could help maintain a baseline quality of life.</p>
+<p>To explore these results further, the lead team conducted a Menti Poll asking the following questions:</p>
+<ul>
+<li>
+<p>If AI and automation eliminate a large number of jobs, should the government provide UBI?</p>
+<ul>
+<li>Yes: 19 students</li>
+<li>No: 8 students
+<ul>
+<li>Students who were unsure raised thoughtful concerns about uncertainty about large‑scale implementation, fear that UBI might preserve a flawed economic system instead of encouraging a better one, hope for alternatives like Universal Basic Capital (UBC), where people build wealth through shared investment funds, belief that regulation could prevent job loss in the first place</li>
+<li>The “no” group had two main arguments: Why should middle‑ and upper‑class people get UBI if they don’t need it? People shouldn’t get money if they don’t contribute to society.</li>
+<li>Additional points of pushback included questions such as
+<ul>
+<li>If robots eventually do most blue‑collar jobs, what happens when there are no traditional ways to “contribute”?</li>
+<li>Just because we can automate everything doesn’t mean we should</li>
+<li>If there are no productive jobs left, how do we rethink incentives, purpose, and meaning?</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>The class then discussed lobbying and how difficult it would be to pass UBI if large firms oppose it. One student raised a deeper question: What is the purpose of life: to produce, or to live? COVID shifted many people’s values toward recreation, family, and well‑being rather than constant productivity</p>
+</li>
+<li>
+<p>Finally, when asked how long it would take to see a significant reduction in jobs due to AI, answers varied. One person said 30 years, but others pointed out that even a 1% job loss is 70,000 jobs. Cultural shifts can change everything in just a few years.</p>
+</li>
+</ul>
+<center>
+<img src="/s26/images/class_shot.png" width=60% alt=""></img><br>
+Source: Menti Poll from Discussion 
+</center>
+
+      </div>
+<hr class="post-separator"></hr>
+
+    
+
+    <footer>
+      <nav>
+	<a href="/s26/posts/" class="button hollow primary">All Posts</a>
+      </nav>
+    </footer>
+
+</div>
+</div>
+
+
+    </main>
+    
+    
+    <footer class="whatisthis">
+  <hr />
+  <div class="row">
+    <div class="column small-12 medium-6">
+      <a href="//aihumanityclass.github.io"><b>cs 4501: humAnIty</b></a><br>
+      <a href="//www.cs.virginia.edu">University of Virginia</a>
+    </div>
+    <div class="column small-14 medium-5">
+      <font size="-1">
+      Subscribe to
+	the <a href="/index.xml"><i class="fa fa-rss-square"></i>&nbsp;RSS feed</a>.
+      <a id="searchsite">
+	<form method="get" action="https://duckduckgo.com/">
+	  <label for="search-field" class="show-for-sr">Search with DuckDuckGo</label>
+	  <input type="search" name="q" maxlength="255" placeholder="Search with DuckDuckGo" id="search-field">
+	  <input type="hidden" name="sites" value="https://aihumanityclass.github.io/"/>
+	  <input type="hidden" name="k7" value="#faf8f8"/>
+	  <input type="hidden" name="kj" value="#b33"/>
+	  <input type="hidden" name="ky" value="#fafafa"/>
+	  <input type="hidden" name="kx" value="b"/>
+	  <input type="hidden" name="ko" value="-1"/>
+	  <input type="hidden" name="k1" value="-1"/>
+	  <input type="submit" value="DuckDuckGo Search" style="visibility: hidden;" />
+	</form>
+      </a>
+</font>
+    </div>
+  </div>
+  </hr>
+</footer>
+
+    
+    
+    <div class="endofpage">
+    </div>
+
+    <script src="/s26/assets/js/jquery.js"></script>
+    <script src="/s26/assets/js/what-input.js"></script>
+    <script src="/s26/assets/js/foundation.min.js"></script>
+    <script src="/s26/assets/js/finite.js"></script>
+
+    <script src="/s26/assets/js/highlight.pack.js"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+
+    
+    
+  </body>
+</html>
