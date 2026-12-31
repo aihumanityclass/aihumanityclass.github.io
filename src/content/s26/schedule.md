@@ -5,6 +5,8 @@ title = "Schedule"
 slug = "schedule"
 +++
 
+<div style="background: #f9a9d3; color: #1f2937; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Spring 2026 Course Schedule</div>
+
 <style>
   table {
   width: 100%;
