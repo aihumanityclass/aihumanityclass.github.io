@@ -5,9 +5,9 @@ title = "Syllabus"
 slug = "syllabus"
 +++
 
-## Preliminary Syllabus 
 
-This course is in development. The partial preliminary syllabus here is provided to give you an idea of what to expect in the class, but is likely to change before the semester starts.
+<div style="background: #f9a9d3; color: #1f2937; font-weight: 700; padding: 0.9rem 1rem; border-radius: 0.35rem; text-align: center;">Spring 2026 Course Syllabus</div>
+
 
 # Overview
 
